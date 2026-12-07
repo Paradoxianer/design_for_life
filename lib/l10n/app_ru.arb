@@ -338,5 +338,7 @@
   "languageDraft": "Черновик — машинный перевод",
   "leaderChecklistAddItem": "Добавить свой пункт",
   "leaderChecklistNewItemHint": "Свой пункт …",
-  "leaderChecklistRemoveItem": "Удалить пункт"
+  "leaderChecklistRemoveItem": "Удалить пункт",
+  "leaderPersonalNotesTitle": "Мои заметки",
+  "leaderPersonalNotesHint": "Свои заметки к этому занятию (хранятся только на этом устройстве) …"
 }

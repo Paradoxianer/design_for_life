@@ -2147,6 +2147,18 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Remove item'**
   String get leaderChecklistRemoveItem;
+
+  /// No description provided for @leaderPersonalNotesTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'My notes'**
+  String get leaderPersonalNotesTitle;
+
+  /// No description provided for @leaderPersonalNotesHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Your own notes on this session (stored only on this device) …'**
+  String get leaderPersonalNotesHint;
 }
 
 class _AppLocalizationsDelegate

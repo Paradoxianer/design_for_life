@@ -338,5 +338,7 @@
   "languageDraft": "Juodraštis – išversta kompiuteriu",
   "leaderChecklistAddItem": "Pridėti savo punktą",
   "leaderChecklistNewItemHint": "Jūsų punktas …",
-  "leaderChecklistRemoveItem": "Pašalinti punktą"
+  "leaderChecklistRemoveItem": "Pašalinti punktą",
+  "leaderPersonalNotesTitle": "Mano užrašai",
+  "leaderPersonalNotesHint": "Savo užrašai apie šį užsiėmimą (saugomi tik šiame įrenginyje) …"
 }

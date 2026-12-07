@@ -1,6 +1,7 @@
 {
   "session_1": {
     "sessionTitle": "Einheit Eins: Hallo, guten Abend und willkommen!",
+    "collapsible": true,
     "sections": [
       {
         "heading": "Einführung in den Kurs / grundlegende Infos",
@@ -22,7 +23,10 @@
       {
         "heading": "Erwartungen",
         "blocks": [
-          { "type": "paragraph", "text": "Wir möchten die Erwartungen der Teilnehmer sammeln." },
+          {
+            "type": "paragraph",
+            "text": "Wir möchten die Erwartungen der Teilnehmer sammeln."
+          },
           {
             "type": "paragraph",
             "text": "Jeder Teilnehmer soll drei Punkte nennen, die ihm für den Kurs wichtig sind. Die Begriffe werden auf der Flipchart mitgeschrieben, sodass sie am Ende des Kurses noch einmal angeschaut werden können."
@@ -39,32 +43,60 @@
       {
         "heading": "Trete in den Riss",
         "blocks": [
-          { "type": "subheading", "text": "Du könntest berufen sein, das Leben eines Fremden zu verändern" },
+          {
+            "type": "subheading",
+            "text": "Du könntest berufen sein, das Leben eines Fremden zu verändern"
+          },
           {
             "type": "paragraph",
             "text": "Wir schauen uns die Karriere eines der größten Propheten der Welt an: Elia war ein wettergegerbter, rauer Geselle aus Tischbe. Er wurde Gottes Werkzeug der Konfrontation. Ganz genau der Mann, der nötig war, als die Sünde überhandnahm. Als es im Land keine geistliche Leitung gab, sondern eine große Kluft zwischen Gott und seinem Volk bestand. Als eine tiefe dämonische Dunkelheit herrschte."
           },
-          { "type": "question", "text": "Kann jemand 1. Könige 16,29-33 vorlesen?" },
+          {
+            "type": "question",
+            "text": "Kann jemand 1. Könige 16,29-33 vorlesen?"
+          },
           {
             "type": "quote",
             "text": "Die Herrschaft Ahabs, des Sohnes Omris, über Israel begann im 38. Jahr der Regierungszeit König Asas von Juda. Er regierte 22 Jahre in Samaria über Israel. Doch Ahab tat, was dem Herrn missfiel, mehr als alle einige vor ihm. Und als genügte es noch nicht, ein Leben wie Jerobeam, der Sohn Nebats, zu führen, nahm er auch noch Isebel, die Tochter von Etbaal, dem König von Sidon, zur Frau und begann, den Baal anzubeten. Zuerst baute er dem Baal in Samaria einen Tempel und darin einen Altar. Dann ließ er ein Ascherabild aufstellen. Er tat mehr, was den Zorn des Herrn, des Gottes Israels, erregte, als alle Könige Israels vor ihm.",
             "reference": "1. Könige 16,29-33"
           },
-          { "type": "paragraph", "text": "Hast du gehört, wie Gottes Herz brach? Spürst du seinen tiefen Schmerz?" },
+          {
+            "type": "paragraph",
+            "text": "Hast du gehört, wie Gottes Herz brach? Spürst du seinen tiefen Schmerz?"
+          },
           {
             "type": "paragraph",
             "text": "Wir sollten ganz klar verstehen, was Ahab getan hat: Er hatte eine Ausländerin geheiratet, die Baal anbetete. Er selbst wurde auch zum Anbeter Baals. Und nicht nur das: Er baute diesem Götzen auch noch ein Haus mit einem Altar für Baal und einer Ascherastatue."
           },
-          { "type": "paragraph", "text": "Schauen wir uns 1. Könige 17,1 an." },
+          {
+            "type": "paragraph",
+            "text": "Schauen wir uns 1. Könige 17,1 an."
+          },
           {
             "type": "quote",
             "text": "Und Elia aus Tischbe in Gilead sagte zu Ahab: „So wahr der Herr, der Gott Israels, lebt – dem ich diene: Die nächsten Jahre wird weder Tau noch Regen fallen, es sei denn, ich ordne es an!“",
             "reference": "1. Könige 17,1"
           },
-          { "type": "paragraph", "text": "Elia betritt die Bühne. Gottes vom Himmel beauftragter Prophet." },
-          { "type": "paragraph", "text": "In dem Vers erfahren wir drei Dinge über Elia:" },
-          { "type": "bulletList", "items": ["Seinen Namen", "Sein Land", "Seinen Charakter und seine Taktik"] },
-          { "type": "subheading", "text": "Sein Name" },
+          {
+            "type": "paragraph",
+            "text": "Elia betritt die Bühne. Gottes vom Himmel beauftragter Prophet."
+          },
+          {
+            "type": "paragraph",
+            "text": "In dem Vers erfahren wir drei Dinge über Elia:"
+          },
+          {
+            "type": "bulletList",
+            "items": [
+              "Seinen Namen",
+              "Sein Land",
+              "Seinen Charakter und seine Taktik"
+            ]
+          },
+          {
+            "type": "subheading",
+            "text": "Sein Name"
+          },
           {
             "type": "paragraph",
             "text": "Das hebräische Wort für Gott im Alten Testament ist Elohim – kurz El. Jah ist die Kurzform von Gottes Namen Jahwe. Der kleine Buchstabe i verweist im Hebräischen auf das Personalpronomen „mein“. Alles zusammen heißt das „Mein Gott ist Jahwe“ oder „Der Herr ist mein Gott“."
@@ -73,13 +105,22 @@
             "type": "paragraph",
             "text": "Ahab und Isebel herrschten über das gesamte Land. Baal war der Götze, der verehrt wurde. Und nun kommt Elia, und schon sein Name sagt: „Ich habe einen Gott! Sein Name ist Jahwe. Nur ihm diene ich.“"
           },
-          { "type": "subheading", "text": "Sein Land" },
-          { "type": "paragraph", "text": "„Elia aus Tischbe“, „Elia der Tischbiter“." },
+          {
+            "type": "subheading",
+            "text": "Sein Land"
+          },
+          {
+            "type": "paragraph",
+            "text": "„Elia aus Tischbe“, „Elia der Tischbiter“."
+          },
           {
             "type": "paragraph",
             "text": "Wir wissen nicht viel über Tischbe – noch nicht einmal genau, wo es lag. Aber wir wissen: Es lag in Gilead, also östlich des Jordans zwischen dem Fluss Jarmuk im Norden an der Grenze zu Damaskus und dem Fluss Jabbok im Süden an der Grenze zu Ammon. Dort gab es nur Einöde und ein hartes Leben in der Natur. Die Menschen dort waren sehr wahrscheinlich rau, wettergegerbt und muskulös. Ein hartes Land, nicht gerade der Ort für hochkultivierte Diplomaten. Elia war wahrscheinlich rau, wettergegerbt und nicht besonders diplomatisch."
           },
-          { "type": "subheading", "text": "Sein Charakter – seine Taktik" },
+          {
+            "type": "subheading",
+            "text": "Sein Charakter – seine Taktik"
+          },
           {
             "type": "paragraph",
             "text": "Elia zeigte wirklich den Charakter eines Propheten: „Right in your face“ – „Ich sag's dir ins Gesicht!“ – Konfrontation. Ohne Zögern und ohne erkennbare Furcht. Er stand vor Ahab, dem König, und kam direkt zum Punkt: „Kein einziger Tropfen Wasser für dieses Land, bis ich es sage!“"
@@ -96,12 +137,18 @@
             "type": "paragraph",
             "text": "Ohne seine Zuhörer darauf vorzubereiten, schüttelt Elia seine Faust direkt vor dem Gesicht des Teufels. Er macht unmissverständlich klar: Kein Regen, danach kein Tau, dann stirbt das Vieh und dann die Menschen – und dann ist Ende im Gelände. Elia macht sein Ding. Er ist der Botschafter, der in die Bresche springen muss. Wirklich einmalig, gesalbt und von Gott gebraucht. Er reist allein, schlägt Alarm und versucht eine abgestumpfte, ja sogar feindselige Nation aufzurütteln."
           },
-          { "type": "paragraph", "text": "Es gibt immer noch solche Leute, die in den Riss treten, die sich bemühen, uns aufzurütteln." },
+          {
+            "type": "paragraph",
+            "text": "Es gibt immer noch solche Leute, die in den Riss treten, die sich bemühen, uns aufzurütteln."
+          },
           {
             "type": "question",
             "text": "Wisst ihr einige Beispiele? Schreibt fünf bis zehn Beispiele von solchen modernen Elias auf, die Gott gebraucht, um eine lebensverändernde Nachricht weiterzugeben. Von tapferen Männern und Frauen, die heute noch bereit sind, aufzustehen und die Botschaft weiterzugeben. Echten Helden."
           },
-          { "type": "paragraph", "text": "Ein anderer Prophet schrieb:" },
+          {
+            "type": "paragraph",
+            "text": "Ein anderer Prophet schrieb:"
+          },
           {
             "type": "quote",
             "text": "Ich hielt Ausschau nach einem unter ihnen, der die Mauer schließt und vor mir für das Land in die Bresche springt, damit ich es nicht zerstöre, aber ich fand niemanden.",
@@ -115,7 +162,10 @@
             "type": "paragraph",
             "text": "Bei DFL geht es darum, sich wirklich ganz genau anzuschauen und zu fragen: Bin ich so jemand? Es geht darum, aufmerksam auf Gottes Stimme zu hören und zu fragen: Was möchte er, dass ich tue? Bin ich bereit zu folgen, egal worum Gott mich bittet? Habe ich den Mut, alleine für Gott einzustehen?"
           },
-          { "type": "paragraph", "text": "Elias Leben lehrt uns, wen Gott braucht:" },
+          {
+            "type": "paragraph",
+            "text": "Elias Leben lehrt uns, wen Gott braucht:"
+          },
           {
             "type": "paragraph",
             "text": "Spezielle Menschen für schwierige Zeiten. Gott brauchte einen ganz besonderen Mann, um als Licht in die Dunkelheit zu leuchten. Keinen Mann aus dem Palast. Keinen Mann mit einem Abschluss von einer Eliteschule. Aber einen Mann, der in die Bresche sprang. Einen, der eben nicht höflich und aalglatt, sondern aus hartem Holz geschnitzt war. Einen, der das Rückgrat hatte, alleine aufzustehen und zu sagen: „Das ist falsch!“ Jemanden, der Auge in Auge mit einem Götzenanbeter dastehen und laut verkünden konnte: „Gott ist Gott!“"
@@ -128,7 +178,10 @@
             "type": "question",
             "text": "Was machst du für eine Figur? Wie sieht es mit deiner Integrität aus? Hast du gegen deine Prinzipien verstoßen, nur um im Geschäft zu bleiben? Nur um nicht ausgeschlossen zu werden? Um gut dazustehen? ... Hast du unangemessene Sprache/Worte gebraucht? Oder bist du einen moralischen Kompromiss eingegangen, damit die anderen dich nicht für prüde halten?"
           },
-          { "type": "subheading", "text": "„Wer sich im Königshof Ahabs wohlfühlt, wird es niemals über sich bringen, mit Elia in die Bresche zu springen.“" },
+          {
+            "type": "subheading",
+            "text": "„Wer sich im Königshof Ahabs wohlfühlt, wird es niemals über sich bringen, mit Elia in die Bresche zu springen.“"
+          },
           {
             "type": "numberedList",
             "items": [
@@ -144,13 +197,18 @@
             "type": "paragraph",
             "text": "Egal, welche Rolle du in deinem Leben einnimmst, du bist keinesfalls unwichtig, wenn es darum geht, für die Wahrheit einzustehen. Welchen Platz hat Gott dir gegeben? Egal, welcher es ist, Gott sagt dir: „Du stehst vor mir und ich möchte dich gebrauchen. Ich möchte dich hier und jetzt und auch in Zukunft als meinen einzigartigen Zeugen gebrauchen.“ Schau dich um: Die Not ist immer noch unglaublich groß und Gott sucht immer noch."
           },
-          { "type": "video", "label": "Optional: Film oder Clip mit geistlichem Thema (z. B. über Mut und Berufung) – frei wählbar", "url": null }
+          {
+            "type": "video",
+            "label": "Optional: Film oder Clip mit geistlichem Thema (z. B. über Mut und Berufung) – frei wählbar",
+            "url": null
+          }
         ]
       }
     ]
   },
   "session_2": {
     "sessionTitle": "Einheit Zwei: Zurück in die Zukunft",
+    "collapsible": true,
     "sections": [
       {
         "heading": "Einführung",
@@ -159,8 +217,14 @@
             "type": "paragraph",
             "text": "Bei DFL ist es nicht so, dass du an diesem Wochenende einen Umschlag bekommst mit Gottes Anleitung für dein Leben. Wir werden versuchen, Gottes Berufung zu erkennen. Es ist wichtig, auf Gottes Berufung zu achten – sonst laufen Dinge in unserem Leben schief. Wir wollen uns gemeinsam anschauen wie Johannes von Gott gebraucht wurde um Berufung von Jesu zu bestätigen."
           },
-          { "type": "paragraph", "text": "Wir lesen, jeder für sich, leise Matthäus 3,1-17." },
-          { "type": "subheading", "text": "Straßenschilder" },
+          {
+            "type": "paragraph",
+            "text": "Wir lesen, jeder für sich, leise Matthäus 3,1-17."
+          },
+          {
+            "type": "subheading",
+            "text": "Straßenschilder"
+          },
           {
             "type": "paragraph",
             "text": "Sucht euch im Internet einige Beispiele für Straßenschilder aus aller Welt, die ihr dann über die Leinwand allen Teilnehmern zeigen könnt."
@@ -178,17 +242,26 @@
             "type": "paragraph",
             "text": "Wir werden uns mit dem Thema Berufung beschäftigen. Den Begriff „berufen sein“ habt ihr schon gehört – vielleicht sogar oft. Vielleicht macht er euch etwas Angst, weil ihr meint, dass Berufung nur eine einmalige, große Sache ist. Aber wir werden über Folgendes nachdenken:"
           },
-          { "type": "paragraph", "text": "Auf welchen Weg ruft mich Gott?\nWas/wie möchte er, dass ich bin?" },
+          {
+            "type": "paragraph",
+            "text": "Auf welchen Weg ruft mich Gott?\nWas/wie möchte er, dass ich bin?"
+          },
           {
             "type": "paragraph",
             "text": "Ein Busfahrer und ein Pastor kommen gleichzeitig am Himmelstor an. Petrus lässt den Busfahrer hinein, den Pastor lässt er draußen stehen. Der Pastor fragt: Warum darf der Busfahrer rein und ich nicht? Petrus erklärt: Wenn du gepredigt hast, schliefen die Leute ein, aber wenn der Busfahrer am Steuer saß, haben die Leute gebetet."
           },
-          { "type": "paragraph", "text": "Wenn ihr eure Berufung wahrnehmt, wird das Auswirkungen auf andere Menschen haben." },
+          {
+            "type": "paragraph",
+            "text": "Wenn ihr eure Berufung wahrnehmt, wird das Auswirkungen auf andere Menschen haben."
+          },
           {
             "type": "paragraph",
             "text": "Jetzt werden wir uns ein paar allgemeine Grundsätze anschauen. Da gibt es zum einen etwas, das tiefer ist als unsere persönliche Berufung – eine grundlegende Berufung. Das sind Dinge, zu denen wir berufen sind, unabhängig von unserer Rasse, unserem Herkunftsland und unseren Begabungen."
           },
-          { "type": "paragraph", "text": "Drei Dinge trafen auf Jesus zu, und sie gelten auch für uns heute." },
+          {
+            "type": "paragraph",
+            "text": "Drei Dinge trafen auf Jesus zu, und sie gelten auch für uns heute."
+          },
           {
             "type": "quote",
             "text": "Um diese Zeit fing Johannes der Täufer an, in der Wüste von Judäa zu predigen: „Kehrt um und wendet euch Gott zu, denn das Himmelreich ist nahe.“ Schon Jesaja hatte auf Johannes hingewiesen, als er verkündete: „Er ist eine Stimme, die in der Wüste ruft: `Schafft Raum für das Kommen des Herrn! Ebnet den Weg!´“ Johannes trug Kleider aus gewebtem Kamelhaar und einen Lederriemen um die Hüften; er ernährte sich von Heuschrecken und wildem Honig. Aus Jerusalem, aus allen Teilen Judäas und aus dem ganzen Jordanland strömten die Menschen hinaus in die Wüste, um ihn predigen zu hören. Und wenn ihre Sünden bekannt hatten, taufte er sie im Jordan. Als er aber sah, dass auch viele Pharisäer und Sadduzäer kamen, um sich von ihm taufen zu lassen, fuhr er sie an: „Ihr Schlangenbrut! Wer hat euch eingeredet, ihr könntet dem bevorstehenden Gericht Gottes entkommen? Beweist durch euren Lebenswandel, dass eure Sünden hinter euch gelassen und euch Gott zugewandt habt. Es genügt nicht zu sagen: `Wir sind Nachkommen Abrahams. Uns kann nichts geschehen.´ Das beweist gar nichts. Wenn Gott wollte, könnte er aus diesen Steinen Kinder Abrahams machen. Die Axt wird schon durch die Luft geschwungen, bereit, eure Wurzeln abzuhacken; denn jeder Baum, der keine guten Früchte bringt, wird umgehauen und ins Feuer geworfen. Ich taufe all diejenigen mit Wasser, die ihren Sünden den Rücken kehren und sich Gott zuwenden. Doch bald kommt einer, der ist viel stärker als ich - so viel gewaltiger, dass ich nicht einmal gut genug bin, sein Diener zu sein. Er wird euch mit dem Heiligen Geist und mit Feuer taufen. Er wird mit seiner Schaufel die Spreu vom Weizen trennen, den Dreschplatz aufräumen und den Weizen in die Scheune bringen; die Spreu aber wird er im ewigen Feuer verbrennen.“",
@@ -202,7 +275,10 @@
             "type": "paragraph",
             "text": "Johannes der Täufer hatte von Gott eine spezielle Aufgabe erhalten: Er sollte die Welt auf Jesu Kommen vorbereiten, sodass die Menschen bereit wären zu hören und zu verstehen, was Jesus zu sagen hatte."
           },
-          { "type": "paragraph", "text": "Johannes war ein ziemlich interessanter Typ:" },
+          {
+            "type": "paragraph",
+            "text": "Johannes war ein ziemlich interessanter Typ:"
+          },
           {
             "type": "bulletList",
             "items": [
@@ -214,7 +290,10 @@
               "Nicht gerade eine einladende Botschaft."
             ]
           },
-          { "type": "paragraph", "text": "Das ist wirklich nicht der Typ, neben dem man in der Straßenbahn sitzen möchte!" },
+          {
+            "type": "paragraph",
+            "text": "Das ist wirklich nicht der Typ, neben dem man in der Straßenbahn sitzen möchte!"
+          },
           {
             "type": "paragraph",
             "text": "Unglaublich, Tausende von Leuten kamen, um ihn zu sehen, und sie hörten ihm zu. Sie reagierten auf seine Worte, indem sie sich taufen ließen und bekannten, dass sie Sünder waren und ihr Leben in Ordnung bringen mussten."
@@ -223,8 +302,15 @@
             "type": "paragraph",
             "text": "Johannes taufte. Und Jesus, das Lamm Gottes, Gott selbst, kam und sagte: „Johannes, taufe mich.“ „Dich, warum? Du brauchst doch keine Buße zu tun.“ Er tat, was Jesus sagte, weil Jesus sich den Menschen gleichstellen wollte. Es war Jesu Vorbereitung für seinen Dienst. Er wollte zeigen: „Ich bin auf eurer Seite.“"
           },
-          { "type": "quote", "text": "„Er, der das Wort ist, wurde Mensch und lebte unter uns.“", "reference": "Johannes 1,14a" },
-          { "type": "subheading", "text": "Er wurde wie wir ... das ist entscheidend für unseren Glauben." },
+          {
+            "type": "quote",
+            "text": "„Er, der das Wort ist, wurde Mensch und lebte unter uns.“",
+            "reference": "Johannes 1,14a"
+          },
+          {
+            "type": "subheading",
+            "text": "Er wurde wie wir ... das ist entscheidend für unseren Glauben."
+          },
           {
             "type": "paragraph",
             "text": "Er wurde ein Jude im Palästina des ersten Jahrhunderts, aß das gleiche Essen und lebte unter derselben römischen Besatzung wie alle anderen. Er schwebte nicht zwei Meter über ihnen. Die Schrift sagt, dass er wie einer von ihnen war, und wenn er sprach, hörten die Leute ihm zu. Sie betrachteten ihn als ihresgleichen, wenn er erklärte, wie man mit einem römischen Soldaten umgehen soll, der einen bittet, sein Marschgepäck eine Meile zu tragen. Jeder wusste, dass Jesus verstand, wie sie sich dabei fühlten. Er sprach über alltägliche Situationen, denen jeder ausgesetzt war."
@@ -233,18 +319,33 @@
             "type": "paragraph",
             "text": "Er war perfekt für die Menschen damals und auch heute vorbereitet durch die Umstände in denen er lebte."
           },
-          { "type": "subheading", "text": "Er fordert uns auf, uns mit anderen zu identifizieren und ihnen persönlich zu begegnen." },
+          {
+            "type": "subheading",
+            "text": "Er fordert uns auf, uns mit anderen zu identifizieren und ihnen persönlich zu begegnen."
+          },
           {
             "type": "paragraph",
             "text": "Was für einen Auftrag Gott auch immer für dich hat, du wirst dich mit einer Gruppe von Menschen identifizieren müssen. Selbst wenn du im Moment nicht weißt, in welche Gegend der Welt dich das führen könnte. Du musst dich identifizieren. „Freue dich mit denen, die sich freuen, und weine mit denen, die weinen.“"
           },
-          { "type": "paragraph", "text": "Was sagt dir Gott, was du jetzt tun sollst?\nHast du den Eindruck, dass du das kannst?" },
+          {
+            "type": "paragraph",
+            "text": "Was sagt dir Gott, was du jetzt tun sollst?\nHast du den Eindruck, dass du das kannst?"
+          },
           {
             "type": "paragraph",
             "text": "Charles Price war Rektor einer theologischen Hochschule. Er hatte es sich zur Gewohnheit gemacht, sich mit jedem Studenten einzeln zu treffen und ihm zwei Fragen zu stellen, bevor er die Hochschule verließ:"
           },
-          { "type": "numberedList", "items": ["Welche Arbeit beabsichtigen Sie zu tun?", "Fühlen Sie sich dieser Aufgabe gewachsen?"] },
-          { "type": "paragraph", "text": "Es gab immer zwei Arten von Antworten:" },
+          {
+            "type": "numberedList",
+            "items": [
+              "Welche Arbeit beabsichtigen Sie zu tun?",
+              "Fühlen Sie sich dieser Aufgabe gewachsen?"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Es gab immer zwei Arten von Antworten:"
+          },
           {
             "type": "numberedList",
             "items": [
@@ -252,7 +353,10 @@
               "Einige wenige sagten, obwohl sie auf dieser Hochschule gut ausgebildet worden seien und die besten Bücher gelesen hätten, seien sie dennoch unsicher, ob sie über das notwendige Wissen verfügten. Charles Price schmunzelte dann und sagte: „Das ist großartig.“ Er erklärte, dass es eine Lücke gebe zwischen dem, wozu uns Gott berufen hat, und dem, was wir aus eigener Kraft tun können, und dass diese Lücke allein durch den Heiligen Geist gefüllt werden könne."
             ]
           },
-          { "type": "subheading", "text": "Wir können Gottes Absichten nicht ohne seine Kraft erfüllen." },
+          {
+            "type": "subheading",
+            "text": "Wir können Gottes Absichten nicht ohne seine Kraft erfüllen."
+          },
           {
             "type": "paragraph",
             "text": "Erfahrung und Befähigung reichen nicht. Jesus sagte zu seinen Jüngern: „Ohne mich könnt ihr nichts tun.“ Als Jesus getauft wurde, erklang aus dem Himmel eine Stimme: „Dies ist mein Sohn, an dem ich Wohlgefallen habe.“ Im Grunde hatte Jesus bis zu diesem Zeitpunkt nicht viel getan. Wir wissen, dass er von seinen Eltern wegging, als sie in Jerusalem waren, und dass er Zimmermann wurde. Aber hier sagte Gott, dass er Wohlgefallen an ihm habe, obwohl er bisher vielleicht nur ein paar Tische und Stühle gebaut hatte, sagte Gott: „Dies ist mein geliebter Sohn, an dem ich Freude und Wohlgefallen habe.“ Gott ist zufrieden mit ihm – nicht mit dem, was er getan hat. Wir wollen immer etwas sehen, damit wir zufrieden sind."
@@ -265,28 +369,59 @@
             "type": "paragraph",
             "text": "Paulus – schiffbrüchig, geschlagen, zurückgewiesen – warum machte er weiter? Fürchtete er sich etwa vor dem gerechten Gott? Nein, er sagt:"
           },
-          { "type": "quote", "text": "„Was immer wir tun, tun wir, weil die Liebe Christi uns bewegt.“", "reference": "2. Korinther 5,14a" },
+          {
+            "type": "quote",
+            "text": "„Was immer wir tun, tun wir, weil die Liebe Christi uns bewegt.“",
+            "reference": "2. Korinther 5,14a"
+          },
           {
             "type": "paragraph",
             "text": "Paulus ersparte sich Burnout und Entmutigung.\nWir müssen lernen, dass wir Gottes Liebe nicht verdienen können. Auch nicht durch ein bestimmtes Maß an Aktivitäten. Seine Liebe steht nicht im Verhältnis zu der Menge der von uns erbrachten Leistungen."
           },
-          { "type": "subheading", "text": "Wir sind überführt durch seine Liebe, sodass wir das tun können, wozu er uns beruft." },
+          {
+            "type": "subheading",
+            "text": "Wir sind überführt durch seine Liebe, sodass wir das tun können, wozu er uns beruft."
+          },
           {
             "type": "paragraph",
             "text": "Jesus war berufen, sich mit anderen zu identifizieren, Vollmacht durch den Heiligen Geist zu bekommen und an einer innigen Beziehung zum Vater festzuhalten, sodass die Liebe des Vaters ihn durchtragen konnte."
           },
-          { "type": "paragraph", "text": "Gott hat uns schon berufen und für seinen Dienst vorbereitet." },
-          { "type": "subheading", "text": "Gebet" },
-          { "type": "video", "label": "Optional: kurzer Clip zum Thema „Gut vorbereitet“ – frei wählbar", "url": null },
+          {
+            "type": "paragraph",
+            "text": "Gott hat uns schon berufen und für seinen Dienst vorbereitet."
+          },
+          {
+            "type": "subheading",
+            "text": "Gebet"
+          },
+          {
+            "type": "video",
+            "label": "Optional: kurzer Clip zum Thema „Gut vorbereitet“ – frei wählbar",
+            "url": null
+          },
           {
             "type": "paragraph",
             "text": "So wie jemand im Voraus alles vorbereitet, damit ein anderer sein Ziel erreicht, hat Gott dich und dein Leben bereits für dein Ziel vorbereitet."
-          },
+          }
+        ]
+      }
+    ]
+  },
+  "session_3": {
+    "sessionTitle": "Lebensbaum – erstelle deinen persönlichen Lebensbaum",
+    "collapsible": true,
+    "sections": [
+      {
+        "heading": "Einführung (am Ende von Einheit Zwei)",
+        "blocks": [
           {
             "type": "paragraph",
             "text": "Wir möchten jetzt zurückschauen auf das, was Gott bisher vorbereitet hat. Ich zeige euch an einem/meinem Lebensbaum, wie so etwas aussehen kann (siehe Anhang)."
           },
-          { "type": "subheading", "text": "Beispiel Lebensbaum zeigen" },
+          {
+            "type": "subheading",
+            "text": "Beispiel Lebensbaum zeigen"
+          },
           {
             "type": "paragraph",
             "text": "Beim Lebensbaum geht es darum alles was dich in der Vergangenheit seit deiner Geburt beeinflusst und geprägt hat sich anzuschauen."
@@ -295,20 +430,27 @@
             "type": "paragraph",
             "text": "In dem Beispiel wurde die Person z.B. von seiner Mutter stark beeinflusst. Durch seine Mutter hat die Person gelernt andere Menschen wertzuschätzen. Aber auch die Ungeduld wurde weitergegeben."
           },
-          { "type": "paragraph", "text": "Eure Aufgabe wird es sein von der Geburt her zu schauen: Wer oder was hat mich beeinflusst, und wie hat mich das geprägt." }
+          {
+            "type": "paragraph",
+            "text": "Eure Aufgabe wird es sein von der Geburt her zu schauen: Wer oder was hat mich beeinflusst, und wie hat mich das geprägt."
+          }
         ]
-      }
-    ]
-  },
-  "session_3": {
-    "sessionTitle": "Lebensbaum – erstelle deinen persönlichen Lebensbaum",
-    "sections": [
+      },
       {
         "heading": "Gruppenarbeit – Lebensbaum zeichnen",
         "blocks": [
-          { "type": "paragraph", "text": "Jeder bekommt Zeit, um seinen Lebensbaum zu zeichnen. Danach gibt es in der Gruppe eine Zeit zum gemeinsamen Austausch, Rückfragen und Reflektion des Lebensbaumes." },
-          { "type": "paragraph", "text": "Es ist darauf zu achten, dass sich die Teilnehmer die Zeit gut einteilen." },
-          { "type": "paragraph", "text": "Gehe zu den einzelnen Teilnehmern und schaue wer gerade \"fest steckt\" oder eine Denkblockade hat.\nUnterstütze einzel oder gezielt mit Fragen z.B:" },
+          {
+            "type": "paragraph",
+            "text": "Jeder bekommt Zeit, um seinen Lebensbaum zu zeichnen. Danach gibt es in der Gruppe eine Zeit zum gemeinsamen Austausch, Rückfragen und Reflektion des Lebensbaumes."
+          },
+          {
+            "type": "paragraph",
+            "text": "Es ist darauf zu achten, dass sich die Teilnehmer die Zeit gut einteilen."
+          },
+          {
+            "type": "paragraph",
+            "text": "Gehe zu den einzelnen Teilnehmern und schaue wer gerade \"fest steckt\" oder eine Denkblockade hat.\nUnterstütze einzel oder gezielt mit Fragen z.B:"
+          },
           {
             "type": "bulletList",
             "items": [
@@ -320,7 +462,10 @@
               "Gab es Krankheiten, andere Erlebnisse, die dich beeinflusst haben?"
             ]
           },
-          { "type": "paragraph", "text": "Besprecht in der Gruppe was jedem aufgefallen ist, dafür kann jeder kurz seinen Lebensbaum präsentieren" },
+          {
+            "type": "paragraph",
+            "text": "Besprecht in der Gruppe was jedem aufgefallen ist, dafür kann jeder kurz seinen Lebensbaum präsentieren"
+          },
           {
             "type": "bulletList",
             "items": [
@@ -337,11 +482,15 @@
   },
   "session_4": {
     "sessionTitle": "Einheit Drei: Das Hier und Jetzt",
+    "collapsible": true,
     "sections": [
       {
         "heading": "„Ich? Auf gar keinen Fall!“",
         "blocks": [
-          { "type": "paragraph", "text": "Gott will ein Team mit dir bilden, im Team mit dir arbeiten, damit du das Ziel erreichen kannst, das er dir gegeben hat." },
+          {
+            "type": "paragraph",
+            "text": "Gott will ein Team mit dir bilden, im Team mit dir arbeiten, damit du das Ziel erreichen kannst, das er dir gegeben hat."
+          },
           {
             "type": "paragraph",
             "text": "Gott stellt immer ein Team zusammen, um eine Aufgabe in seinem Auftrag zu übernehmen. Drei Szenen aus dem Alten Testament liefern einen Anhaltspunkt, wie Gott sein Team auswählt. In jedem Abschnitt schauen wir uns die Situation an, unmittelbar nachdem Gott jemandem auf die Schulter getippt und ihn für eine bestimmte Aufgabe berufen hat."
@@ -393,36 +542,31 @@
         ]
       },
       {
-        "heading": "Gruppenarbeit (Abschluss Einheit Drei)",
+        "heading": "Gemeinsames Gebet",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Schreibt auf was wir vom Lebensbaum und aus den Fragebögen gelernt haben. Du kannst gern deine bisherigen Ergebnisse auf Seite 10 im Teilnehmerheft in der Tabelle vermerken.\nErmutige die Teilnehmer die Eindrücke in einem Bild aufzumalen oder in einer Collage zu verarbeiten."
-          },
-          { "type": "paragraph", "text": "Die Frage dabei:" },
-          { "type": "bulletList", "items": ["Bei welchen Tätigkeiten würden alle Dinge (Geschichte, Gaben, Werte) zusammenkommen."] },
-          { "type": "paragraph", "text": "Die Teilnehmer können sich gegenseitig ihre entstandenen Bilder vorstellen, dabei sind folgende Fragen hilfreich:" },
-          {
-            "type": "bulletList",
-            "items": [
-              "Welche Schlüsse kannst du aus deinen Fragebögen und dem Lebensbaum ziehen?",
-              "Was für ein „großes Bild“ (was für einen großen Entwurf) kannst du darin erkennen?",
-              "Gibt es etwas, das dich überrascht hat?"
-            ]
-          },
-          { "type": "subheading", "text": "Gemeinsames Gebet" }
+            "text": "Die Einheit mit einem gemeinsamen Gebet abschließen."
+          }
         ]
       }
     ]
   },
   "session_5": {
     "sessionTitle": "Gaben",
+    "collapsible": true,
     "sections": [
       {
         "heading": "Gaben",
         "blocks": [
-          { "type": "paragraph", "text": "Du hast aber auch einige Gaben vom Heiligen Geist bekommen." },
-          { "type": "paragraph", "text": "Was wissen wir über geistliche Gaben? 1. Korinther 12 sagt uns viel dazu." },
+          {
+            "type": "paragraph",
+            "text": "Du hast aber auch einige Gaben vom Heiligen Geist bekommen."
+          },
+          {
+            "type": "paragraph",
+            "text": "Was wissen wir über geistliche Gaben? 1. Korinther 12 sagt uns viel dazu."
+          },
           {
             "type": "bulletList",
             "items": [
@@ -443,7 +587,10 @@
       {
         "heading": "Gruppenarbeit – Gaben",
         "blocks": [
-          { "type": "paragraph", "text": "Tauscht euch in der Gruppe aus:" },
+          {
+            "type": "paragraph",
+            "text": "Tauscht euch in der Gruppe aus:"
+          },
           {
             "type": "bulletList",
             "items": [
@@ -459,22 +606,43 @@
   },
   "session_6": {
     "sessionTitle": "Werte",
+    "collapsible": true,
     "sections": [
       {
         "heading": "Werte",
         "blocks": [
-          { "type": "paragraph", "text": "(Zehn Minuten Zeit, um Fragen zu Werten zu beantworten)" },
-          { "type": "paragraph", "text": "Zähle deine acht wichtigsten Werte auf und gib eine persönliche Erklärung dazu." },
-          { "type": "paragraph", "text": "Deine Werte können sich verändern.\nIn meinem nächsten Lebensabschnitt werden folgende Werte wichtig sein: acht Werte." },
-          { "type": "paragraph", "text": "Genau das ist es, wo du dich einbringen wirst." },
-          { "type": "video", "label": "Optional: kurzer Clip zum Thema „Wenn alles zusammenpasst“ – frei wählbar", "url": null },
-          { "type": "paragraph", "text": "Also, wenn alles zusammenkommt ... deine Werte und deine Gaben, dann bist du am produktivsten." }
+          {
+            "type": "paragraph",
+            "text": "(Zehn Minuten Zeit, um Fragen zu Werten zu beantworten)"
+          },
+          {
+            "type": "paragraph",
+            "text": "Zähle deine acht wichtigsten Werte auf und gib eine persönliche Erklärung dazu."
+          },
+          {
+            "type": "paragraph",
+            "text": "Deine Werte können sich verändern.\nIn meinem nächsten Lebensabschnitt werden folgende Werte wichtig sein: acht Werte."
+          },
+          {
+            "type": "paragraph",
+            "text": "Genau das ist es, wo du dich einbringen wirst."
+          },
+          {
+            "type": "video",
+            "label": "Optional: kurzer Clip zum Thema „Wenn alles zusammenpasst“ – frei wählbar",
+            "url": null
+          },
+          {
+            "type": "paragraph",
+            "text": "Also, wenn alles zusammenkommt ... deine Werte und deine Gaben, dann bist du am produktivsten."
+          }
         ]
       }
     ]
   },
   "session_7": {
     "sessionTitle": "Einheit Vier: Bete, träume, höre!",
+    "collapsible": true,
     "sections": [
       {
         "heading": "Vorbereitung",
@@ -488,9 +656,18 @@
       {
         "heading": "Input",
         "blocks": [
-          { "type": "paragraph", "text": "Gott will mit dir reden. Durch alles, was du hörst, und durch alles, was du bisher im Leben erlebt hast. Er will/kann aber auch direkt mit dir reden (Johannes 10,3)." },
-          { "type": "paragraph", "text": "Wir wollen versuchen, auf das zu antworten, was wir bisher erfahren haben, aber auch zu hören. Zuzuhören, was er uns sagen will." },
-          { "type": "paragraph", "text": "Wir wollen dies durch folgende Schritte tun:" },
+          {
+            "type": "paragraph",
+            "text": "Gott will mit dir reden. Durch alles, was du hörst, und durch alles, was du bisher im Leben erlebt hast. Er will/kann aber auch direkt mit dir reden (Johannes 10,3)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Wir wollen versuchen, auf das zu antworten, was wir bisher erfahren haben, aber auch zu hören. Zuzuhören, was er uns sagen will."
+          },
+          {
+            "type": "paragraph",
+            "text": "Wir wollen dies durch folgende Schritte tun:"
+          },
           {
             "type": "numberedList",
             "items": [
@@ -501,14 +678,23 @@
               "Überprüfe alle „Antworten“ anhand der Bibel."
             ]
           },
-          { "type": "subheading", "text": "Einige Beispiele von Gebetserhörungen/Gottes Reden in deinem Leben" },
-          { "type": "paragraph", "text": "Lobpreiszeit und Gebet (ca. 30 Min.)" }
+          {
+            "type": "subheading",
+            "text": "Einige Beispiele von Gebetserhörungen/Gottes Reden in deinem Leben"
+          },
+          {
+            "type": "paragraph",
+            "text": "Lobpreiszeit und Gebet (ca. 30 Min.)"
+          }
         ]
       },
       {
         "heading": "Hörendes Gebet – Durchführung",
         "blocks": [
-          { "type": "paragraph", "text": "Hörendes Gebet ist ein wichtiger Teil von DFL. An der Stelle lassen wir als Leiter los und geben die Teilnehmer ganz bewusst in die Hand Gottes." },
+          {
+            "type": "paragraph",
+            "text": "Hörendes Gebet ist ein wichtiger Teil von DFL. An der Stelle lassen wir als Leiter los und geben die Teilnehmer ganz bewusst in die Hand Gottes."
+          },
           {
             "type": "paragraph",
             "text": "Leise christliche Musik (am besten instrumental) im Hintergrund spielen lassen. Die Teilnehmer auffordern, das Gehörte umzusetzen und Rücksicht auf andere Beter zu nehmen.\nWenn man denkt, dass man fertig ist, leise sein bzw. die Möglichkeit geben, leise zu gehen (Offenes Ende).\nDie Teilnehmer sollen die Möglichkeit bekommen, das hörende Gebet selbst auszuprobieren. Es kann aber auch (parallel) ein persönliches „Hören“ der Leiter Gruppe für jeden Einzelnen angeboten werden. Dafür am besten einen Zeitplan für die TN erstellen, plane ca. 20 Minuten pro Person ein und 5 Minuten Zeit zum \"wechseln\". Lege Bibel, Stifte und Zettel bereit. Es ist hilfreich auf den Zettel den Namen und das Datum zu schreiben."
@@ -517,71 +703,254 @@
             "type": "paragraph",
             "text": "Das hörende Gebet ist ganz entscheidend. Es soll eine entspannte und störungsfreie Atmosphäre geschaffen werden (keine Handys, keine störenden Geräusche). Die Teilnehmer werden dabei aufgefordert, nicht nur eigenen Anliegen und Dank an Gott zu bringen, sondern auch Ihm Zeit zum Antworten zu geben und sich Zeit zu nehmen darauf zu hören."
           },
-          { "type": "subheading", "text": "Die empfangenen Eindrücke weitergeben!! NICHT INTERPRETIEREN ODER KOMMENTIEREN." },
+          {
+            "type": "subheading",
+            "text": "Die empfangenen Eindrücke weitergeben!! NICHT INTERPRETIEREN ODER KOMMENTIEREN."
+          },
           {
             "type": "paragraph",
             "text": "In der Runde: Entweder stehst du in der großen Gruppe als Ansprechpartner bereit. In der Zeit kann viel passieren, muss aber nicht. Sei aber vorbereitet auf Gottes Wirken! Sei gefasst darauf, dass Dinge aus dem Leben aufbrechen (Weinen ist normal und gehört dazu.)\nVersuche zu spüren ob die Person gerade Zeit alleine mit Gott benötigt oder Gebets- / Seelsorgezeit"
           },
-          { "type": "subheading", "text": "In der kleinen Gruppe (Hören für eine Person)" },
-          { "type": "paragraph", "text": "Zwei oder mehr Mitarbeiter hören gemeinsam für eine Person." },
-          { "type": "paragraph", "text": "Erkläre noch einmal den Ablauf" },
+          {
+            "type": "subheading",
+            "text": "In der kleinen Gruppe (Hören für eine Person)"
+          },
+          {
+            "type": "paragraph",
+            "text": "Zwei oder mehr Mitarbeiter hören gemeinsam für eine Person."
+          },
+          {
+            "type": "paragraph",
+            "text": "Erkläre noch einmal den Ablauf"
+          },
           {
             "type": "numberedList",
-            "items": ["Sünden bekennen,", "Satan hat keine Macht,", "keine eigenen Gedanken,", "Hören,", "Austausch,", "Überprüfe alle „Antworten“ mit der Bibel"]
+            "items": [
+              "Sünden bekennen,",
+              "Satan hat keine Macht,",
+              "keine eigenen Gedanken,",
+              "Hören,",
+              "Austausch,",
+              "Überprüfe alle „Antworten“ mit der Bibel"
+            ]
           },
-          { "type": "paragraph", "text": "Erkläre, dass es auch sein kann, dass \"nichts\" gehört wird." },
-          { "type": "paragraph", "text": "Jeder hörende bekommt einen Zettel. Auch hier ist hilfreich auf den Zettel den Namen und das Datum zu schreiben.\nDer Leitende spricht ein kurzes Gebet am Anfang." }
+          {
+            "type": "paragraph",
+            "text": "Erkläre, dass es auch sein kann, dass \"nichts\" gehört wird."
+          },
+          {
+            "type": "paragraph",
+            "text": "Jeder hörende bekommt einen Zettel. Auch hier ist hilfreich auf den Zettel den Namen und das Datum zu schreiben.\nDer Leitende spricht ein kurzes Gebet am Anfang."
+          }
         ]
       },
       {
         "heading": "Wichtige Bibelstellen zum hörenden Gebet",
         "blocks": [
-          { "type": "paragraph", "text": "Eine Auswahl an Bibelstellen, geordnet nach der Art, wie Gott zu uns sprechen kann – hilfreich, um Teilnehmern verschiedene Zugänge zum hörenden Gebet aufzuzeigen." },
-          { "type": "subheading", "text": "Sehen" },
-          { "type": "quote", "text": "Schaut euch doch um! Überall reifen die Felder heran und sind schon jetzt bereit zur Ernte.", "reference": "Johannes 4,35b" },
-          { "type": "subheading", "text": "Gerüche" },
-          { "type": "quote", "text": "Dem Herrn gefiel das Opfer und er sprach zu sich: „Nie mehr will ich um der Menschen willen die Erde verfluchen und alles Lebendige vernichten, so wie ich es gerade getan habe, auch wenn die Gedanken und Taten der Menschen schon von Kindheit an böse sind.“", "reference": "1. Mose 8,21" },
-          { "type": "subheading", "text": "Hören" },
-          { "type": "quote", "text": "Morgen für Morgen öffnet er mir das Ohr, damit ich höre, wie ein Jünger hört.", "reference": "Jesaja 50,4-5b" },
-          { "type": "subheading", "text": "Schmecken" },
-          { "type": "quote", "text": "Schmecke und sieh, dass der Herr gut ist. Freuen darf sich, wer auf ihn vertraut!", "reference": "Psalm 34,9" },
-          { "type": "subheading", "text": "Fühlen" },
-          { "type": "quote", "text": "Und nach dem Erdbeben kam ein Feuer, doch der Herr war nicht im Feuer. Und nach dem Feuer ertönte ein leises Säuseln.", "reference": "1. Könige 19,12" },
-          { "type": "subheading", "text": "Meditieren" },
-          { "type": "quote", "text": "Glücklich ist der Mensch, der nicht auf den Rat der Gottlosen hört, der sich am Leben der Sünder kein Beispiel nimmt und sich nicht mit Spöttern abgibt. Voller Freude tut er den Willen des Herrn und denkt über sein Gesetz Tag und Nacht nach. Er ist wie ein Baum, der am Flussufer wurzelt und Jahr für Jahr reiche Frucht trägt. Seine Blätter welken nicht, und alles, was er tut, gelingt ihm.", "reference": "Psalm 1,1-3" },
-          { "type": "subheading", "text": "Laut aussprechen" },
-          { "type": "quote", "text": "Herr, mein Gott, für immer will ich dir danken!", "reference": "Psalm 30,13b" },
-          { "type": "subheading", "text": "Schreiben" },
-          { "type": "quote", "text": "Dann wies der Herr Mose an: „Schreib dies zur Erinnerung auf ...“", "reference": "2. Mose 17,14a" },
-          { "type": "subheading", "text": "Erinnern" },
-          { "type": "quote", "text": "Gib den Israeliten folgende Anweisung: `Ihr und eure Nachkommen sollt Quasten an dem Saum eurer Gewänder befestigen und an jeder Quaste eine blaue Kordel anbringen. Jedes Mal wenn ihr sie anschaut, sollen die Quasten euch an die Gebote des Herrn erinnern, damit ihr sie befolgt und nicht eure eigenen Wege geht und mir so untreu werdet.", "reference": "4. Mose 15,38-39" },
-          { "type": "subheading", "text": "Gestalten" },
-          { "type": "quote", "text": "Dann sollst du ein Stirnblatt aus reinem Gold anfertigen und darauf mithilfe der Siegelstecherkunst die folgenden Worte eingravieren: „Dem Herrn geweiht“.", "reference": "2. Mose 28,36" },
-          { "type": "subheading", "text": "Tanz" },
-          { "type": "quote", "text": "Dann nahm die Prophetin Mirjam, Aarons Schwester, ihr Tamburin und alle Frauen tanzten mit Tamburinen hinter ihr her. Mirjam sang dazu: „Singt dem Herrn, denn er ist hoch erhaben; Pferde und Reiter warf er ins Meer.“", "reference": "2. Mose 15,20-21" },
-          { "type": "subheading", "text": "Lieder" },
-          { "type": "quote", "text": "Er legte mir ein neues Lied in meinen Mund, mit dem ich unseren Gott loben kann. Viele werden sehen, was er getan hat, und darüber staunen. Sie werden dem Herrn vertrauen.", "reference": "Psalm 40,4" },
-          { "type": "subheading", "text": "Träume, Bilder (Visionen)" },
-          { "type": "quote", "text": "Aber Gott redet doch auf die eine und andere Weise, wir merken es nur nicht. Im Traum, in einer nächtlichen Vision, wenn tiefer Schlaf auf den Menschen fällt, wenn er in seinem Bett schlummert, da öffnet er dem Menschen das Ohr und erschreckt ihn mit seiner Warnung, um ihn von falschem Handeln abzubringen und ihn vor Hochmut zu bewahren. Er will seine Seele vor dem Grab retten und sein Leben vor dem Wurfgeschoss des Todes.", "reference": "Hiob 33,14-18" }
+          {
+            "type": "paragraph",
+            "text": "Eine Auswahl an Bibelstellen, geordnet nach der Art, wie Gott zu uns sprechen kann – hilfreich, um Teilnehmern verschiedene Zugänge zum hörenden Gebet aufzuzeigen."
+          },
+          {
+            "type": "subheading",
+            "text": "Sehen"
+          },
+          {
+            "type": "quote",
+            "text": "Schaut euch doch um! Überall reifen die Felder heran und sind schon jetzt bereit zur Ernte.",
+            "reference": "Johannes 4,35b"
+          },
+          {
+            "type": "subheading",
+            "text": "Gerüche"
+          },
+          {
+            "type": "quote",
+            "text": "Dem Herrn gefiel das Opfer und er sprach zu sich: „Nie mehr will ich um der Menschen willen die Erde verfluchen und alles Lebendige vernichten, so wie ich es gerade getan habe, auch wenn die Gedanken und Taten der Menschen schon von Kindheit an böse sind.“",
+            "reference": "1. Mose 8,21"
+          },
+          {
+            "type": "subheading",
+            "text": "Hören"
+          },
+          {
+            "type": "quote",
+            "text": "Morgen für Morgen öffnet er mir das Ohr, damit ich höre, wie ein Jünger hört.",
+            "reference": "Jesaja 50,4-5b"
+          },
+          {
+            "type": "subheading",
+            "text": "Schmecken"
+          },
+          {
+            "type": "quote",
+            "text": "Schmecke und sieh, dass der Herr gut ist. Freuen darf sich, wer auf ihn vertraut!",
+            "reference": "Psalm 34,9"
+          },
+          {
+            "type": "subheading",
+            "text": "Fühlen"
+          },
+          {
+            "type": "quote",
+            "text": "Und nach dem Erdbeben kam ein Feuer, doch der Herr war nicht im Feuer. Und nach dem Feuer ertönte ein leises Säuseln.",
+            "reference": "1. Könige 19,12"
+          },
+          {
+            "type": "subheading",
+            "text": "Meditieren"
+          },
+          {
+            "type": "quote",
+            "text": "Glücklich ist der Mensch, der nicht auf den Rat der Gottlosen hört, der sich am Leben der Sünder kein Beispiel nimmt und sich nicht mit Spöttern abgibt. Voller Freude tut er den Willen des Herrn und denkt über sein Gesetz Tag und Nacht nach. Er ist wie ein Baum, der am Flussufer wurzelt und Jahr für Jahr reiche Frucht trägt. Seine Blätter welken nicht, und alles, was er tut, gelingt ihm.",
+            "reference": "Psalm 1,1-3"
+          },
+          {
+            "type": "subheading",
+            "text": "Laut aussprechen"
+          },
+          {
+            "type": "quote",
+            "text": "Herr, mein Gott, für immer will ich dir danken!",
+            "reference": "Psalm 30,13b"
+          },
+          {
+            "type": "subheading",
+            "text": "Schreiben"
+          },
+          {
+            "type": "quote",
+            "text": "Dann wies der Herr Mose an: „Schreib dies zur Erinnerung auf ...“",
+            "reference": "2. Mose 17,14a"
+          },
+          {
+            "type": "subheading",
+            "text": "Erinnern"
+          },
+          {
+            "type": "quote",
+            "text": "Gib den Israeliten folgende Anweisung: `Ihr und eure Nachkommen sollt Quasten an dem Saum eurer Gewänder befestigen und an jeder Quaste eine blaue Kordel anbringen. Jedes Mal wenn ihr sie anschaut, sollen die Quasten euch an die Gebote des Herrn erinnern, damit ihr sie befolgt und nicht eure eigenen Wege geht und mir so untreu werdet.",
+            "reference": "4. Mose 15,38-39"
+          },
+          {
+            "type": "subheading",
+            "text": "Gestalten"
+          },
+          {
+            "type": "quote",
+            "text": "Dann sollst du ein Stirnblatt aus reinem Gold anfertigen und darauf mithilfe der Siegelstecherkunst die folgenden Worte eingravieren: „Dem Herrn geweiht“.",
+            "reference": "2. Mose 28,36"
+          },
+          {
+            "type": "subheading",
+            "text": "Tanz"
+          },
+          {
+            "type": "quote",
+            "text": "Dann nahm die Prophetin Mirjam, Aarons Schwester, ihr Tamburin und alle Frauen tanzten mit Tamburinen hinter ihr her. Mirjam sang dazu: „Singt dem Herrn, denn er ist hoch erhaben; Pferde und Reiter warf er ins Meer.“",
+            "reference": "2. Mose 15,20-21"
+          },
+          {
+            "type": "subheading",
+            "text": "Lieder"
+          },
+          {
+            "type": "quote",
+            "text": "Er legte mir ein neues Lied in meinen Mund, mit dem ich unseren Gott loben kann. Viele werden sehen, was er getan hat, und darüber staunen. Sie werden dem Herrn vertrauen.",
+            "reference": "Psalm 40,4"
+          },
+          {
+            "type": "subheading",
+            "text": "Träume, Bilder (Visionen)"
+          },
+          {
+            "type": "quote",
+            "text": "Aber Gott redet doch auf die eine und andere Weise, wir merken es nur nicht. Im Traum, in einer nächtlichen Vision, wenn tiefer Schlaf auf den Menschen fällt, wenn er in seinem Bett schlummert, da öffnet er dem Menschen das Ohr und erschreckt ihn mit seiner Warnung, um ihn von falschem Handeln abzubringen und ihn vor Hochmut zu bewahren. Er will seine Seele vor dem Grab retten und sein Leben vor dem Wurfgeschoss des Todes.",
+            "reference": "Hiob 33,14-18"
+          }
+        ]
+      },
+      {
+        "heading": "Nachbesprechung (Einheit Fünf)",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Die Bilder/Texte, die während der Gebetszeit am letzten Abend entstanden sind, werden erklärt und besprochen. Dabei ist es sinnvoll, besonders die Bezüge zur Bibel, zu den Gaben, Werten und Leidenschaften zu hinterfragen/herauszustreichen."
+          }
+        ]
+      }
+    ]
+  },
+  "session_synthesis": {
+    "sessionTitle": "Verknüpfungen – das große Bild",
+    "collapsible": true,
+    "sections": [
+      {
+        "heading": "Gruppenarbeit IV – Das große Bild",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Schreibt auf was wir vom Lebensbaum und aus den Fragebögen gelernt haben. Du kannst gern deine bisherigen Ergebnisse auf Seite 10 im Teilnehmerheft in der Tabelle vermerken.\nErmutige die Teilnehmer die Eindrücke in einem Bild aufzumalen oder in einer Collage zu verarbeiten."
+          },
+          {
+            "type": "paragraph",
+            "text": "Die Frage dabei:"
+          },
+          {
+            "type": "bulletList",
+            "items": [
+              "Bei welchen Tätigkeiten würden alle Dinge (Geschichte, Gaben, Werte) zusammenkommen."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Die Teilnehmer können sich gegenseitig ihre entstandenen Bilder vorstellen, dabei sind folgende Fragen hilfreich:"
+          },
+          {
+            "type": "bulletList",
+            "items": [
+              "Welche Schlüsse kannst du aus deinen Fragebögen und dem Lebensbaum ziehen?",
+              "Was für ein „großes Bild“ (was für einen großen Entwurf) kannst du darin erkennen?",
+              "Gibt es etwas, das dich überrascht hat?"
+            ]
+          }
         ]
       }
     ]
   },
   "session_9": {
     "sessionTitle": "Einheit Fünf: Weißt du, wohin die Reise geht?",
+    "collapsible": true,
     "sections": [
       {
         "heading": "Deine Berufung – deine Reaktion",
         "blocks": [
-          { "type": "video", "label": "Optional: kurzer Clip zum Thema „Ein Ziel vor Augen“ – frei wählbar", "url": null },
-          { "type": "paragraph", "text": "Wenn Gott uns ruft, sollen wir ein klares Ziel vor Augen haben.\nGott hat jedem von uns ein Ziel gegeben.\nEinmal ein allgemeingültiges welches wir immer wieder in der Bibel finden z.B. Mk 16,15ff.\nAber er hat auch für jeden einzelnen ein Konkretes Ziel" },
-          { "type": "quote", "text": "Denn ich weiß genau, welche Pläne ich für euch gefasst habe, spricht der HERR. ›Mein Plan ist, euch Heil zu geben und kein Leid. Ich gebe euch Zukunft und Hoffnung.", "reference": "Jeremia 29,11" },
-          { "type": "paragraph", "text": "Gott will dir also so ein Ziel geben\nHeute Morgen wollen wir schauen, was Gott uns sagt, dass wir als Nächstes tun sollen." },
+          {
+            "type": "video",
+            "label": "Optional: kurzer Clip zum Thema „Ein Ziel vor Augen“ – frei wählbar",
+            "url": null
+          },
+          {
+            "type": "paragraph",
+            "text": "Wenn Gott uns ruft, sollen wir ein klares Ziel vor Augen haben.\nGott hat jedem von uns ein Ziel gegeben.\nEinmal ein allgemeingültiges welches wir immer wieder in der Bibel finden z.B. Mk 16,15ff.\nAber er hat auch für jeden einzelnen ein Konkretes Ziel"
+          },
+          {
+            "type": "quote",
+            "text": "Denn ich weiß genau, welche Pläne ich für euch gefasst habe, spricht der HERR. ›Mein Plan ist, euch Heil zu geben und kein Leid. Ich gebe euch Zukunft und Hoffnung.",
+            "reference": "Jeremia 29,11"
+          },
+          {
+            "type": "paragraph",
+            "text": "Gott will dir also so ein Ziel geben\nHeute Morgen wollen wir schauen, was Gott uns sagt, dass wir als Nächstes tun sollen."
+          },
           {
             "type": "paragraph",
             "text": "Gestern haben wir uns mit der Grundlage der Berufung beschäftigt, die Gott uns schenkt. Dabei haben wir erkannt, dass die Beziehung zum Vater und die Abhängigkeit vom Heiligen Geist notwendig sind, um die nötige Kraft zu bekommen."
           },
-          { "type": "paragraph", "text": "Für jeden gibt es eine Berufung und auf jede Berufung muss eine Reaktion erfolgen." },
+          {
+            "type": "paragraph",
+            "text": "Für jeden gibt es eine Berufung und auf jede Berufung muss eine Reaktion erfolgen."
+          },
           {
             "type": "paragraph",
             "text": "Man erzählt die Geschichte, dass ein neuer Pfarrer in eine Gemeinde kam. Er dachte sich, dass er die Gemeinde am schnellsten kennenlernen könne, wenn er jedes Gemeindeglied auf seiner Liste besuchte. Er ging zu einem Haus und klopfte an der Tür. Vor dem Haus war das Auto geparkt, daher war er sicher, jemanden anzutreffen, doch niemand kam an die Tür. Schließlich fand er einen Zettel in seiner Tasche und schrieb darauf: „Siehe, ich stehe vor der Tür und klopfe an. Wenn jemand meine Stimme hören wird und die Tür auftun, zu dem werde ich hin-eingehen und das Abendmahl mit ihm halten und er mit mir“ (Offenbarung 3,20). Am folgenden Sonntag nahm er die Kollekte mit in sein Büro und fand darin denselben Zettel. Auf der Rückseite des Zettels hatte jemand den Bibelvers aus 1. Mose 3,10 geschrieben: „Ich hörte dich im Garten und fürchtete mich, weil ich nackt war, und so versteckte ich mich.“"
@@ -595,44 +964,90 @@
       {
         "heading": "Maria (Lukas 1,26-38)",
         "blocks": [
-          { "type": "quote", "text": "Als Elisabeth im sechsten Monat schwanger war, sandte Gott den Engel Gabriel nach Nazareth, in eine Stadt in Galiläa, zu einem Mädchen, das noch Jungfrau war. Sie hieß Maria und war mit einem namens Josef verlobt, einem Nachfahren von David. Gabriel erschien ihr und sagte: „Sei gegrüßt! Du beschenkt mit großer Gnade! Der Herr ist mit dir!“", "reference": "Lukas 1,26-28" },
-          { "type": "paragraph", "text": "Maria erfuhr, dass sie auserwählt war, ein Kind zur Welt zu bringen, den Messias, auf den Israel jahrelang gewartet hatte. Und als ihr das gesagt wurde, reagierte sie mit Gehorsam: „Ich bin bereit, Gottes Willen zu tun, seine Dienerin zu sein.“ Was sollte sie als Nächstes tun? Nichts. Alles, was sie von sich aus tun konnte, würde ihren Ruf zerstören." },
-          { "type": "paragraph", "text": "Eine ähnliche Geschichte lesen wir in der Bibel über Abraham und Sara. Auch ihnen wurde gesagt, dass sie ein Baby bekommen würden. Und ohne indiskret sein zu wollen ... wir wissen alle, dass sie etwas tun mussten, damit diese Verheißung eintraf." },
-          { "type": "paragraph", "text": "Maria musste nur warten und eigentlich nichts dazu tun." },
-          { "type": "paragraph", "text": "Es ist unwahrscheinlich, dass jemand von uns denselben besonderen Ruf erhält wie Maria. (Jesus wird wiederkommen, aber wir können gewiss sein, dass es nicht wie sein erstes Kommen sein wird!)" },
-          { "type": "paragraph", "text": "Aber manchmal offenbart Gott alles nicht so schnell. Und man muss warten." }
+          {
+            "type": "quote",
+            "text": "Als Elisabeth im sechsten Monat schwanger war, sandte Gott den Engel Gabriel nach Nazareth, in eine Stadt in Galiläa, zu einem Mädchen, das noch Jungfrau war. Sie hieß Maria und war mit einem namens Josef verlobt, einem Nachfahren von David. Gabriel erschien ihr und sagte: „Sei gegrüßt! Du beschenkt mit großer Gnade! Der Herr ist mit dir!“",
+            "reference": "Lukas 1,26-28"
+          },
+          {
+            "type": "paragraph",
+            "text": "Maria erfuhr, dass sie auserwählt war, ein Kind zur Welt zu bringen, den Messias, auf den Israel jahrelang gewartet hatte. Und als ihr das gesagt wurde, reagierte sie mit Gehorsam: „Ich bin bereit, Gottes Willen zu tun, seine Dienerin zu sein.“ Was sollte sie als Nächstes tun? Nichts. Alles, was sie von sich aus tun konnte, würde ihren Ruf zerstören."
+          },
+          {
+            "type": "paragraph",
+            "text": "Eine ähnliche Geschichte lesen wir in der Bibel über Abraham und Sara. Auch ihnen wurde gesagt, dass sie ein Baby bekommen würden. Und ohne indiskret sein zu wollen ... wir wissen alle, dass sie etwas tun mussten, damit diese Verheißung eintraf."
+          },
+          {
+            "type": "paragraph",
+            "text": "Maria musste nur warten und eigentlich nichts dazu tun."
+          },
+          {
+            "type": "paragraph",
+            "text": "Es ist unwahrscheinlich, dass jemand von uns denselben besonderen Ruf erhält wie Maria. (Jesus wird wiederkommen, aber wir können gewiss sein, dass es nicht wie sein erstes Kommen sein wird!)"
+          },
+          {
+            "type": "paragraph",
+            "text": "Aber manchmal offenbart Gott alles nicht so schnell. Und man muss warten."
+          }
         ]
       },
       {
         "heading": "Samuel (1. Samuel 16)",
         "blocks": [
-          { "type": "quote", "text": "Auf diese Weise wurden Samuel sieben Söhne Isais vorgestellt. Doch Samuel sagte zu Isai: „Der Herr hat keinen von ihnen erwählt.“ Dann fragte er: „Sind das alle deine Söhne?“ „Der Jüngste fehlt noch“, antwortete Isai. „Er ist draußen auf den Feldern und hütet die Schafe.“ „Lass ihn sofort holen“, sagte Samuel. „Wir können nicht anfangen, bis er da ist.“ Da ließ Isai ihn holen. Er war sonnengebräunt, gut aussehend und hatte schöne Augen. Und der Herr sprach: „Ja, das ist er; salbe ihn.“", "reference": "1. Samuel 16,10-12" },
-          { "type": "paragraph", "text": "Israel wird von seinem ersten König regiert. Saul war von Gott erwählt, aber nach einer Weile hat er nicht mehr auf Gott gehört. Also sagt Gott zu Samuel, dass er Saul verworfen hat und dass er jemanden anderen zum König salben soll. Er erklärt ganz genau, wo er ihn finden wird: In der Familie Isais. Samuel geht also zum stattlichsten und ältesten Sohn in der Annahme, dass dieser der Auserwählte sei. Nein. Zum zweiten. Nein. Zum dritten. Nein. Zum vierten. Nein. Zum fünften. Nein. Zum sechsten. Nein. Und zum siebten. Nein. Keiner der Söhne ist der Richtige. Was würdest du tun? So schnell wie möglich versuchen, aus der Nummer Rauszukommen?" },
-          { "type": "paragraph", "text": "Aber Samuel war es gewohnt, auf Gott zu hören. Erinnert ihr euch, als er jung war und mit Eli zusammen im Tempel wohnte, da sprach Gott zu Samuel und Eli half ihm zu verstehen, was es bedeutete. Als Samuel also alle sieben Söhne gesehen hatte und es schien, als hätte Isai ihm alle Söhne gezeigt, da stellte er die lächerliche Frage, ob es noch mehr Söhne gäbe?" },
-          { "type": "paragraph", "text": "Und sie sagten, dass da noch einer sei, der Jüngste, der auf dem Feld die Schafe hütete. Der junge David wurde zu Samuel gebracht, der ihn salbte. Aber obwohl das in 1. Samuel 16 passierte, dauerte es noch lange, bis er dann in 2. Samuel 4 König wurde.." },
-          { "type": "paragraph", "text": "Einige von euch wissen, was sie später tun werden, aber Gott sagt: „Jetzt noch nicht, lest und beobachtet Menschen, die ein mir wohlgefälliges Leben führen. Bereitet euch vor, auch wenn eure Zeit noch nicht gekommen ist, damit ihr dann bereit seid.“" }
+          {
+            "type": "quote",
+            "text": "Auf diese Weise wurden Samuel sieben Söhne Isais vorgestellt. Doch Samuel sagte zu Isai: „Der Herr hat keinen von ihnen erwählt.“ Dann fragte er: „Sind das alle deine Söhne?“ „Der Jüngste fehlt noch“, antwortete Isai. „Er ist draußen auf den Feldern und hütet die Schafe.“ „Lass ihn sofort holen“, sagte Samuel. „Wir können nicht anfangen, bis er da ist.“ Da ließ Isai ihn holen. Er war sonnengebräunt, gut aussehend und hatte schöne Augen. Und der Herr sprach: „Ja, das ist er; salbe ihn.“",
+            "reference": "1. Samuel 16,10-12"
+          },
+          {
+            "type": "paragraph",
+            "text": "Israel wird von seinem ersten König regiert. Saul war von Gott erwählt, aber nach einer Weile hat er nicht mehr auf Gott gehört. Also sagt Gott zu Samuel, dass er Saul verworfen hat und dass er jemanden anderen zum König salben soll. Er erklärt ganz genau, wo er ihn finden wird: In der Familie Isais. Samuel geht also zum stattlichsten und ältesten Sohn in der Annahme, dass dieser der Auserwählte sei. Nein. Zum zweiten. Nein. Zum dritten. Nein. Zum vierten. Nein. Zum fünften. Nein. Zum sechsten. Nein. Und zum siebten. Nein. Keiner der Söhne ist der Richtige. Was würdest du tun? So schnell wie möglich versuchen, aus der Nummer Rauszukommen?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Aber Samuel war es gewohnt, auf Gott zu hören. Erinnert ihr euch, als er jung war und mit Eli zusammen im Tempel wohnte, da sprach Gott zu Samuel und Eli half ihm zu verstehen, was es bedeutete. Als Samuel also alle sieben Söhne gesehen hatte und es schien, als hätte Isai ihm alle Söhne gezeigt, da stellte er die lächerliche Frage, ob es noch mehr Söhne gäbe?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Und sie sagten, dass da noch einer sei, der Jüngste, der auf dem Feld die Schafe hütete. Der junge David wurde zu Samuel gebracht, der ihn salbte. Aber obwohl das in 1. Samuel 16 passierte, dauerte es noch lange, bis er dann in 2. Samuel 4 König wurde.."
+          },
+          {
+            "type": "paragraph",
+            "text": "Einige von euch wissen, was sie später tun werden, aber Gott sagt: „Jetzt noch nicht, lest und beobachtet Menschen, die ein mir wohlgefälliges Leben führen. Bereitet euch vor, auch wenn eure Zeit noch nicht gekommen ist, damit ihr dann bereit seid.“"
+          }
         ]
       },
       {
         "heading": "Paulus (Apostelgeschichte 9)",
         "blocks": [
-          { "type": "quote", "text": "Während er nach Damaskus unterwegs war, umstrahlte ihn plötzlich vom Himmel her ein blendend helles Licht! Er fiel zu Boden und hörte eine Stimme: „Saul, Saul! Warum verfolgst du mich?“ „Wer bist du, Herr?“, fragte er. Die Stimme antwortete: „Ich bin Jesus, den du verfolgst!“", "reference": "Apostelgeschichte 9,3-5" },
-          { "type": "paragraph", "text": "Paulus, ein angesehener jüdischer Gelehrter, der vehement gegen die christliche Lehre angeht und sogar die Christen bekämpft, wird auf seinem Weg nach Damaskus von einem Licht umstrahlt, das ihn erblinden lässt. Eine Stimme fordert ihn auf, sein Leben radikal zu verändern. Er muss neue Prioritäten setzen; neue Perspektiven finden; neue Verhaltensweisen einüben. Er muss sich von seiner gesamten Vergangenheit lösen. Er muss die, die er hasste, umarmen, in sein Herz aufnehmen." },
-          { "type": "paragraph", "text": "Das ist so, als wäre Osama bin Laden Pfarrer einer Gemeinde in Amerika geworden. Paulus, der religiöse Terrorist, der Christen verfolgt hat, wird ein Mann Gottes und alles verändert sich." },
-          { "type": "paragraph", "text": "Und vielleicht wissen manche von euch, dass nach diesem Wochenende für sie nichts mehr wie vorher sein wird. Die Veränderung in eurem Leben wird riesig sein. Wenn ihr wieder zu Hause seid, werdet ihr anderen erzählen müssen, was ihr erlebt habt, und manche von euch werden ihren Arbeitsplatz, ihr Zuhause oder ihre Gemeinde verlassen." },
-          { "type": "paragraph", "text": "Gott erwartet eine Antwort auf seinen Ruf, und ihr müsst von ihm erfahren, was sein Wille ist." }
-        ]
-      },
-      {
-        "heading": "Gruppenarbeit",
-        "blocks": [
-          { "type": "paragraph", "text": "Die Bilder/Texte, die während der Gebetszeit am letzten Abend entstanden sind, werden erklärt und besprochen. Dabei ist es sinnvoll, besonders die Bezüge zur Bibel, zu den Gaben, Werten und Leidenschaften zu hinterfragen/herauszustreichen." }
+          {
+            "type": "quote",
+            "text": "Während er nach Damaskus unterwegs war, umstrahlte ihn plötzlich vom Himmel her ein blendend helles Licht! Er fiel zu Boden und hörte eine Stimme: „Saul, Saul! Warum verfolgst du mich?“ „Wer bist du, Herr?“, fragte er. Die Stimme antwortete: „Ich bin Jesus, den du verfolgst!“",
+            "reference": "Apostelgeschichte 9,3-5"
+          },
+          {
+            "type": "paragraph",
+            "text": "Paulus, ein angesehener jüdischer Gelehrter, der vehement gegen die christliche Lehre angeht und sogar die Christen bekämpft, wird auf seinem Weg nach Damaskus von einem Licht umstrahlt, das ihn erblinden lässt. Eine Stimme fordert ihn auf, sein Leben radikal zu verändern. Er muss neue Prioritäten setzen; neue Perspektiven finden; neue Verhaltensweisen einüben. Er muss sich von seiner gesamten Vergangenheit lösen. Er muss die, die er hasste, umarmen, in sein Herz aufnehmen."
+          },
+          {
+            "type": "paragraph",
+            "text": "Das ist so, als wäre Osama bin Laden Pfarrer einer Gemeinde in Amerika geworden. Paulus, der religiöse Terrorist, der Christen verfolgt hat, wird ein Mann Gottes und alles verändert sich."
+          },
+          {
+            "type": "paragraph",
+            "text": "Und vielleicht wissen manche von euch, dass nach diesem Wochenende für sie nichts mehr wie vorher sein wird. Die Veränderung in eurem Leben wird riesig sein. Wenn ihr wieder zu Hause seid, werdet ihr anderen erzählen müssen, was ihr erlebt habt, und manche von euch werden ihren Arbeitsplatz, ihr Zuhause oder ihre Gemeinde verlassen."
+          },
+          {
+            "type": "paragraph",
+            "text": "Gott erwartet eine Antwort auf seinen Ruf, und ihr müsst von ihm erfahren, was sein Wille ist."
+          }
         ]
       }
     ]
   },
   "session_10": {
     "sessionTitle": "Einheit Sechs: Übermorgen",
+    "collapsible": true,
     "sections": [
       {
         "heading": "Vorbereitung",
@@ -654,8 +1069,14 @@
       {
         "heading": "Einzelgespräche",
         "blocks": [
-          { "type": "paragraph", "text": "Dauer: 15 Minuten + 5 Minuten, um Gesprächspartner zu wechseln" },
-          { "type": "paragraph", "text": "Fragen für Einzelgespräche:" },
+          {
+            "type": "paragraph",
+            "text": "Dauer: 15 Minuten + 5 Minuten, um Gesprächspartner zu wechseln"
+          },
+          {
+            "type": "paragraph",
+            "text": "Fragen für Einzelgespräche:"
+          },
           {
             "type": "bulletList",
             "items": [
@@ -672,7 +1093,10 @@
       {
         "heading": "Gemeinsames Gebet und Lobpreis",
         "blocks": [
-          { "type": "paragraph", "text": "Gemeinsamer Abschluss des Wochenendes im Gebet und Lobpreis." }
+          {
+            "type": "paragraph",
+            "text": "Gemeinsamer Abschluss des Wochenendes im Gebet und Lobpreis."
+          }
         ]
       }
     ]

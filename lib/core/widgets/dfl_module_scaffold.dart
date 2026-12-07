@@ -230,7 +230,10 @@ class DflModuleScaffoldState extends State<DflModuleScaffold> {
                   : widget.result,
             ),
             if (_leaderNoteSession != null)
-              LeaderNoteView(session: _leaderNoteSession!)
+              LeaderNoteView(
+                session: _leaderNoteSession!,
+                sessionId: widget.leaderNoteSessionId,
+              )
             else
               const SizedBox.shrink(),
           ],

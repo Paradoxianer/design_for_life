@@ -35,8 +35,9 @@ void main() {
     // Matches assets/config/timeline_config.json's session ids - every
     // "Einheit" from the Leiterheft plus the modules it interleaves with
     // (Lebensbaum, Gaben, Werte, Checkliste). Sessions without printed
-    // leader notes (Gruppenfoto, Feedback, Persönlichkeitsprofil, Imagine,
-    // Verknüpfungen) are intentionally absent rather than present-but-empty.
+    // leader notes (Gruppenfoto, Feedback, Persönlichkeitsprofil, Imagine)
+    // are intentionally absent rather than present-but-empty. Verknüpfungen
+    // carries Gruppenarbeit IV (Das große Bild).
     expect(sessions.keys.toSet(), {
       'session_1',
       'session_2',
@@ -45,19 +46,20 @@ void main() {
       'session_5',
       'session_6',
       'session_7',
+      'session_synthesis',
       'session_9',
       'session_10',
       'session_checklist',
     });
 
-    // Die Checkliste enthält zusätzlich die Mitarbeiterschulung als
-    // ausklappbare Bereiche; normale Einheiten bleiben durchgehender Text.
+    // Alle Einheiten zeigen ihre Abschnitte als ausklappbare Bereiche; die
+    // Checkliste enthält zusätzlich die Mitarbeiterschulung.
     expect(sessions['session_checklist']!.collapsible, isTrue);
     expect(
       sessions['session_checklist']!.sections.map((s) => s.heading),
       contains('Mitarbeiterschulung: Hörendes Gebet'),
     );
-    expect(sessions['session_1']!.collapsible, isFalse);
+    expect(sessions['session_1']!.collapsible, isTrue);
 
     for (final entry in sessions.entries) {
       expect(
@@ -79,6 +81,7 @@ void main() {
       'session_5',
       'session_6',
       'session_7',
+      'session_synthesis',
       'session_9',
       'session_10',
       'session_checklist',

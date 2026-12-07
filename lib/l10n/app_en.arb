@@ -466,5 +466,7 @@
   "languageDraft": "Draft – machine translated",
   "leaderChecklistAddItem": "Add your own item",
   "leaderChecklistNewItemHint": "Your own item …",
-  "leaderChecklistRemoveItem": "Remove item"
+  "leaderChecklistRemoveItem": "Remove item",
+  "leaderPersonalNotesTitle": "My notes",
+  "leaderPersonalNotesHint": "Your own notes on this session (stored only on this device) …"
 }

@@ -16,13 +16,16 @@ class LeaderBookletPdf {
 
   /// Reihenfolge: Checkliste zuerst, dann session_1, session_2, ...
   /// (numerisch, nicht alphabetisch - sonst käme session_10 vor session_2).
+  /// Verknüpfungen stehen wie im Zeitplan zwischen Einheit Vier (session_7)
+  /// und Einheit Fünf (session_9).
   static List<MapEntry<String, LeaderNoteSession>> orderedSessions(
     Map<String, LeaderNoteSession> sessions,
   ) {
-    int rank(String id) {
+    double rank(String id) {
       if (id == 'session_checklist') return -1;
+      if (id == 'session_synthesis') return 7.5;
       final number = int.tryParse(id.replaceFirst('session_', ''));
-      return number ?? 1000;
+      return number?.toDouble() ?? 1000;
     }
 
     final entries = sessions.entries.toList()

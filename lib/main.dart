@@ -46,6 +46,7 @@ import 'features/privacy/privacy_notice_cubit.dart';
 import 'features/privacy/privacy_notice_gate.dart';
 import 'features/privacy/privacy_screen.dart';
 import 'features/leader_notes/bloc/leader_checklist_cubit.dart';
+import 'features/leader_notes/bloc/leader_personal_notes_cubit.dart';
 import 'core/blocs/language_cubit.dart';
 import 'features/leader_notes/bloc/leader_mode_bloc.dart';
 import 'features/leader_notes/screens/leader_materials_screen.dart';
@@ -99,6 +100,7 @@ void main() async {
           BlocProvider(create: (context) => LanguageCubit()),
           BlocProvider(create: (context) => PrivacyNoticeCubit()),
           BlocProvider(create: (context) => LeaderChecklistCubit()),
+          BlocProvider(create: (context) => LeaderPersonalNotesCubit()),
           BlocProvider(create: (context) => ChecklistBloc()),
         ],
         child: const DflApp(),
