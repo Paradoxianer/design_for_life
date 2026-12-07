@@ -68,7 +68,13 @@ class TimelineModuleRegistry {
 
     switch (session.moduleId) {
       case 'module_notes':
-        return 'notes/$moduleSessionId?title=$titleParam$modeSuffix';
+        // Mehrere Einheiten teilen sich Notiz-Daten-IDs, die nicht zur
+        // Einheit passen (z. B. Einheit Drei = session_4 speichert unter
+        // session_3). Die Leiter-Infos hängen an der Einheit selbst, daher
+        // geht deren ID extra mit.
+        final leaderParam = Uri.encodeQueryComponent(session.id);
+        return 'notes/$moduleSessionId?title=$titleParam'
+            '&leaderSession=$leaderParam$modeSuffix';
       case 'module_synthesis':
         return 'synthesis?title=$titleParam'
             '&giftsSession=session_5'
