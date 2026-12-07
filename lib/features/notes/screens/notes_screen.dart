@@ -11,12 +11,18 @@ import '../widgets/notes_result.dart';
 
 class NotesScreen extends StatelessWidget {
   final String sessionId;
+
+  /// Einheit, deren Leiter-Infos gezeigt werden (Zeitstrahl-ID). Weicht von
+  /// [sessionId] ab, wenn die Einheit ihre Notizen unter einer anderen ID
+  /// speichert (siehe timeline_config.json, moduleSessionId).
+  final String? leaderNoteSessionId;
   final String title;
   final bool initialEditMode;
 
   const NotesScreen({
     super.key,
     required this.sessionId,
+    this.leaderNoteSessionId,
     required this.title,
     this.initialEditMode = true,
   });
@@ -77,7 +83,7 @@ class NotesScreen extends StatelessWidget {
         return DflModuleScaffold(
           title: title,
           initialEditMode: initialEditMode,
-          leaderNoteSessionId: sessionId,
+          leaderNoteSessionId: leaderNoteSessionId ?? sessionId,
           shareableContent: shareContent.items.isNotEmpty ? shareContent : null,
           onShare: (selectedItems) {
             ShareService.shareContent(

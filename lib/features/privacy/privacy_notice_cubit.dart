@@ -6,6 +6,11 @@ import 'package:hydrated_bloc/hydrated_bloc.dart';
 /// trackt noch Daten an Dritte sendet. „Alle Daten löschen“ setzt auch das
 /// zurück, der Hinweis erscheint dann wieder.
 class PrivacyNoticeCubit extends HydratedCubit<bool> {
+  /// Fester Speicherschlüssel: Der Standard (runtimeType) wird im
+  /// Web-Release minifiziert und ändert sich mit jedem Build.
+  @override
+  String get storagePrefix => 'PrivacyNoticeCubit';
+
   /// [acknowledged] ist nur der Startwert, wenn nichts gespeichert ist
   /// (Tests setzen ihn auf true, damit der Hinweis nicht die App überdeckt).
   PrivacyNoticeCubit({bool acknowledged = false}) : super(acknowledged);

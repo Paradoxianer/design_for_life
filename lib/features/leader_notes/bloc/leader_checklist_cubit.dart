@@ -23,6 +23,11 @@ class LeaderChecklistState extends Equatable {
 /// hinzugefügt wurden. Schlüssel ist "<Liste>|<Text>", damit gleiche Texte in
 /// verschiedenen Listen nicht gemeinsam abgehakt werden.
 class LeaderChecklistCubit extends HydratedCubit<LeaderChecklistState> {
+  /// Fester Speicherschlüssel: Der Standard (runtimeType) wird im
+  /// Web-Release minifiziert und ändert sich mit jedem Build.
+  @override
+  String get storagePrefix => 'LeaderChecklistCubit';
+
   LeaderChecklistCubit() : super(const LeaderChecklistState());
 
   static String keyFor(String heading, String item) => '$heading|$item';

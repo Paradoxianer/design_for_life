@@ -15,9 +15,9 @@ class InvalidBackupException implements Exception {
 /// change, since Release 1 is local-first with no server sync.
 ///
 /// Every module is a [HydratedBloc], each hydrating itself from
-/// `HydratedBloc.storage` under its own key - by default just the bloc's
-/// class name (see `HydratedMixin.storagePrefix`/`storageToken`), since none
-/// of this app's blocs override it. That makes a full backup possible
+/// `HydratedBloc.storage` under its own key - the bloc's class name, set as a
+/// fixed `storagePrefix` override in every bloc (the default, runtimeType, is
+/// minified in web release builds and changes with every build). That makes a full backup possible
 /// without each bloc needing its own export/import event: read every known
 /// key's raw stored value, bundle it, and on import write the same keys
 /// back - already-running bloc instances then need [RestartWidget] to

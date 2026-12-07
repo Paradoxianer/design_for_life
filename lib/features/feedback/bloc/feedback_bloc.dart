@@ -4,6 +4,11 @@ import 'feedback_event.dart';
 import 'feedback_state.dart';
 
 class FeedbackBloc extends HydratedBloc<FeedbackEvent, FeedbackState> {
+  /// Fester Speicherschlüssel: Der Standard (runtimeType) wird im
+  /// Web-Release minifiziert und ändert sich mit jedem Build.
+  @override
+  String get storagePrefix => 'FeedbackBloc';
+
   final FeedbackQuestionsRepository repository;
 
   FeedbackBloc({required this.repository}) : super(const FeedbackState()) {

@@ -113,5 +113,50 @@ void main() {
       expect(imagineRoute, startsWith('imagine/session_imagine?title='));
       expect(imagineRoute, contains('mode=result'));
     });
+
+    test('notes route carries the unit id for its leader notes', () {
+      // Einheit Drei speichert ihre Notizen unter session_3, ihre
+      // Leiter-Infos hängen aber an session_4 (session_3 ist der Lebensbaum).
+      const unitThree = DflSession(
+        id: 'session_4',
+        title: 'Einheit Drei',
+        type: SessionType.lecture,
+        moduleId: 'module_notes',
+        moduleSessionId: 'session_3',
+      );
+      final route = TimelineModuleRegistry.buildRoute(unitThree)!;
+      expect(route, startsWith('notes/session_3?'));
+      expect(Uri.parse(route).queryParameters['leaderSession'], 'session_4');
+    });
+
+    test('each unit with leader notes resolves to its own leader notes', () {
+      final config =
+          jsonDecode(
+                File('assets/config/timeline_config.json').readAsStringSync(),
+              )
+              as Map<String, dynamic>;
+      final leaderNotes =
+          jsonDecode(
+                File('assets/data/leader_notes_de.json').readAsStringSync(),
+              )
+              as Map<String, dynamic>;
+      for (final raw in config['sessions'] as List<dynamic>) {
+        final session = Map<String, dynamic>.from(raw as Map);
+        final id = session['id'] as String;
+        if (!leaderNotes.containsKey(id)) continue;
+        final moduleId = session['moduleId'] as String;
+        final dataId = session['moduleSessionId'] as String? ?? id;
+        // Nur das Notiz-Modul reicht die Einheit-ID extra durch (siehe
+        // Test oben); alle anderen Module schlagen die Leiter-Infos unter
+        // ihrer Daten-ID nach - die muss dann zur Einheit passen.
+        if (moduleId == 'module_notes') continue;
+        expect(
+          dataId,
+          id,
+          reason:
+              '$id ($moduleId) would show the leader notes of $dataId instead',
+        );
+      }
+    });
   });
 }

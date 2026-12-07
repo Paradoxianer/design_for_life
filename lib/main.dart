@@ -145,6 +145,8 @@ class _DflAppState extends State<DflApp> {
               final mode = state.uri.queryParameters['mode'];
               return NotesScreen(
                 sessionId: sessionId,
+                leaderNoteSessionId:
+                    state.uri.queryParameters['leaderSession'],
                 title: title,
                 initialEditMode: mode != 'result',
               );

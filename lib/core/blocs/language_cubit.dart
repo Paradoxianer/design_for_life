@@ -4,6 +4,11 @@ import 'package:hydrated_bloc/hydrated_bloc.dart';
 /// automatisch nach Gerätesprache. Lokal gespeichert wie die übrigen
 /// Einstellungen.
 class LanguageCubit extends HydratedCubit<String?> {
+  /// Fester Speicherschlüssel: Der Standard (runtimeType) wird im
+  /// Web-Release minifiziert und ändert sich mit jedem Build.
+  @override
+  String get storagePrefix => 'LanguageCubit';
+
   LanguageCubit() : super(null);
 
   void select(String? code) => emit(code);
