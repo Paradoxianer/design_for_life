@@ -48,6 +48,10 @@ void main() {
     expect(text('session_2'), isNot(contains('Beispiel Lebensbaum zeigen')));
     // Das große Bild: in Verknüpfungen statt in Einheit Drei.
     expect(text('session_synthesis'), contains('Das große Bild'));
+    // Davor der Josef-Input (Leiterheft „Einheit fünf: das große Bild
+    // zusammensetzen“).
+    final synthesis = (de['session_synthesis'] as Map)['sections'] as List;
+    expect((synthesis.first as Map)['heading'], contains('Josef'));
     expect(text('session_4'), isNot(contains('Lebensbaum')));
     // Gebetseindrücke besprechen: im Hörenden Gebet statt in Einheit Fünf.
     expect(text('session_7'), contains('Gebetszeit am letzten Abend'));

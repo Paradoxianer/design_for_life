@@ -886,6 +886,92 @@
     "collapsible": true,
     "sections": [
       {
+        "heading": "Input: Josef – das große Bild zusammensetzen",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Bei Josef sieht man, wie alles zusammenspielt: seine Vergangenheit, seine Begabungen, seine Werte und seine Gaben – auch dann, wenn es ihm gerade nicht gut geht."
+          },
+          {
+            "type": "subheading",
+            "text": "Seine Vergangenheit"
+          },
+          {
+            "type": "quote",
+            "text": "Joseph aber hatte einen Traum und verkündete ihn seinen Brüdern; da hassten sie ihn noch mehr. Siehe, wir banden Garben auf dem Feld, und siehe, da richtete sich meine Garbe auf und blieb stehen; und siehe, eure Garben stellten sich ringsumher und warfen sich vor meiner Garbe nieder! Da sprachen seine Brüder zu ihm: Willst du etwa unser König werden? Willst du über uns herrschen? Darum hassten sie ihn noch mehr, wegen seiner Träume und wegen seiner Reden.",
+            "reference": "1. Mose 37,5.7-8"
+          },
+          {
+            "type": "bulletList",
+            "items": [
+              "Was er bei seinem Vater Jakob erlebt hat, prägt ihn: Er ist der Lieblingssohn – mit allem Guten und mit dem Neid der Brüder.",
+              "Seine Träume zeigen früh, dass Gott etwas mit ihm vorhat.",
+              "Auch das Schwere gehört zu seiner Geschichte: Die Brüder verkaufen ihn nach Ägypten."
+            ]
+          },
+          {
+            "type": "subheading",
+            "text": "Seine Begabung"
+          },
+          {
+            "type": "bulletList",
+            "items": [
+              "Bei Potifar merkt man schnell, was in Josef steckt: Er organisiert und verwaltet so gut, dass Potifar ihm das ganze Haus anvertraut (1. Mose 39,2-6).",
+              "Gott segnet, was er tut – seine Begabung wird sichtbar, obwohl er als Sklave dort ist."
+            ]
+          },
+          {
+            "type": "subheading",
+            "text": "Seine Werte"
+          },
+          {
+            "type": "quote",
+            "text": "Es geschah aber nach diesen Begebenheiten, dass die Frau seines Herrn ihre Augen auf Joseph warf und zu ihm sprach: Lege dich zu mir! Er aber weigerte sich und sprach zu der Frau seines Herrn: Siehe, mein Herr verlässt sich auf mich und kümmert sich um nichts, was im Haus vorgeht, und hat alles in meine Hand gegeben, was ihm gehört.",
+            "reference": "1. Mose 39,7-8"
+          },
+          {
+            "type": "bulletList",
+            "items": [
+              "Ebenfalls bei Potifar: Josef verrät seine Werte nicht – Treue zu seinem Herrn und zu Gott.",
+              "Dafür nimmt er in Kauf, alles zu verlieren: Er landet unschuldig im Gefängnis."
+            ]
+          },
+          {
+            "type": "subheading",
+            "text": "Seine Gaben – im Gefängnis"
+          },
+          {
+            "type": "quote",
+            "text": "Sie antworteten ihm: Wir haben einen Traum gehabt, und keiner ist da, der ihn deuten kann! Joseph sprach zu ihnen: Kommen die Deutungen nicht von Gott? Erzählt es mir doch! Da sprach Joseph zu ihm: Dies ist die Deutung: Die drei Reben sind drei Tage.",
+            "reference": "1. Mose 40,8.12"
+          },
+          {
+            "type": "bulletList",
+            "items": [
+              "Gerade im Gefängnis, wo es ihm schlecht geht, setzt Josef seine Gabe ein: Er deutet Träume.",
+              "Er weiß, woher die Gabe kommt: „Kommen die Deutungen nicht von Gott?“"
+            ]
+          },
+          {
+            "type": "subheading",
+            "text": "Das große Bild"
+          },
+          {
+            "type": "bulletList",
+            "items": [
+              "Alles spielt zusammen: Vergangenheit, Begabung, Werte und Gaben.",
+              "Trotzdem kann es einem im Moment nicht gut gehen – obwohl man an der richtigen Stelle ist.",
+              "Das Gefängnis war notwendig: Nur so kam Josef an den Hof des Pharaos (1. Mose 41).",
+              "Oft erkennt man Gottes Plan erst im Rückblick (vgl. 1. Mose 50,20)."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Überleitung zur Gruppenarbeit: Genau so wollen wir jetzt bei uns selbst schauen – was hat Gott in unsere Vergangenheit, unsere Begabungen, Werte und Gaben gelegt, und wie passt das zusammen?"
+          }
+        ]
+      },
+      {
         "heading": "Gruppenarbeit IV – Das große Bild",
         "blocks": [
           {
