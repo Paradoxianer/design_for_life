@@ -6,6 +6,11 @@ part 'checklist_event.dart';
 part 'checklist_state.dart';
 
 class ChecklistBloc extends HydratedBloc<ChecklistEvent, ChecklistState> {
+  /// Fester Speicherschlüssel: Der Standard (runtimeType) wird im
+  /// Web-Release minifiziert und ändert sich mit jedem Build.
+  @override
+  String get storagePrefix => 'ChecklistBloc';
+
   ChecklistBloc() : super(ChecklistState.initial()) {
     on<ToggleChecklistItem>(_onToggleChecklistItem);
     on<AddCustomChecklistItem>(_onAddCustomChecklistItem);

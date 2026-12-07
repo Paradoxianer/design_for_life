@@ -5,6 +5,11 @@ import 'package:hydrated_bloc/hydrated_bloc.dart';
 /// "<Abschnitt>|<Text>", damit gleiche Texte in verschiedenen Listen nicht
 /// gemeinsam abgehakt werden.
 class LeaderChecklistCubit extends HydratedCubit<Set<String>> {
+  /// Fester Speicherschlüssel: Der Standard (runtimeType) wird im
+  /// Web-Release minifiziert und ändert sich mit jedem Build.
+  @override
+  String get storagePrefix => 'LeaderChecklistCubit';
+
   LeaderChecklistCubit() : super(const <String>{});
 
   static String keyFor(String heading, String item) => '$heading|$item';

@@ -4,6 +4,11 @@ import 'personal_style_event.dart';
 import 'personal_style_state.dart';
 
 class PersonalStyleBloc extends HydratedBloc<PersonalStyleEvent, PersonalStyleState> {
+  /// Fester Speicherschlüssel: Der Standard (runtimeType) wird im
+  /// Web-Release minifiziert und ändert sich mit jedem Build.
+  @override
+  String get storagePrefix => 'PersonalStyleBloc';
+
   final PersonalStyleRepository repository;
 
   PersonalStyleBloc({required this.repository}) : super(const PersonalStyleState()) {

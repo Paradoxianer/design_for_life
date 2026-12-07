@@ -119,6 +119,11 @@ class ToggleTreeNodeCollapsed extends LifeTreeEvent {
 }
 
 class LifeTreeBloc extends EntryListBloc {
+  /// Fester Speicherschlüssel: Der Standard (runtimeType) wird im
+  /// Web-Release minifiziert und ändert sich mit jedem Build.
+  @override
+  String get storagePrefix => 'LifeTreeBloc';
+
   LifeTreeBloc() : super(const LifeTreeState()) {
     on<AddTreeNode>(_onAddTreeNode);
     on<UpdateTreeNodeText>(_onUpdateTreeNodeText);

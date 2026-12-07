@@ -15,6 +15,11 @@ part 'leader_mode_state.dart';
 /// (the value ships inside the app bundle), so don't rely on it to protect
 /// anything actually sensitive.
 class LeaderModeBloc extends HydratedBloc<LeaderModeEvent, LeaderModeState> {
+  /// Fester Speicherschlüssel: Der Standard (runtimeType) wird im
+  /// Web-Release minifiziert und ändert sich mit jedem Build.
+  @override
+  String get storagePrefix => 'LeaderModeBloc';
+
   static const String _secret = 'dfl-leader';
 
   LeaderModeBloc() : super(const LeaderModeState()) {
