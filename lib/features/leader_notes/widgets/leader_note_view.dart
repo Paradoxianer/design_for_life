@@ -4,6 +4,7 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import '../bloc/leader_checklist_cubit.dart';
+import '../bloc/leader_personal_notes_cubit.dart';
 import '../models/leader_note_block.dart';
 import '../models/leader_note_session.dart';
 
@@ -16,7 +17,11 @@ import '../models/leader_note_session.dart';
 class LeaderNoteView extends StatelessWidget {
   final LeaderNoteSession session;
 
-  const LeaderNoteView({super.key, required this.session});
+  /// Einheit-ID (z. B. "session_4"). Ist sie gesetzt, erscheint unter den
+  /// Leiter-Infos ein Feld für eigene Notizen zu dieser Einheit.
+  final String? sessionId;
+
+  const LeaderNoteView({super.key, required this.session, this.sessionId});
 
   @override
   Widget build(BuildContext context) {
@@ -38,6 +43,8 @@ class LeaderNoteView extends StatelessWidget {
                 // Eigener Key je Abschnitt, damit der Auf-/Zu-Zustand beim
                 // Neuaufbau der Liste erhalten bleibt.
                 key: PageStorageKey<String>('leader-note-${section.heading}'),
+                // Nur ein Abschnitt: gleich aufgeklappt zeigen.
+                initiallyExpanded: session.sections.length == 1,
                 shape: const Border(),
                 collapsedShape: const Border(),
                 title: Text(
@@ -50,17 +57,34 @@ class LeaderNoteView extends StatelessWidget {
                 childrenPadding: const EdgeInsets.fromLTRB(16, 0, 16, 16),
                 expandedCrossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  for (final (index, block) in section.blocks.indexed) ...[
-                    _LeaderNoteBlockView(
-                      block: block,
-                      sectionHeading: section.heading,
-                      blockIndex: index,
+                  // Eigener Speicherplatz für den Inhalt: Die ExpansionTile
+                  // legt ihren Auf-/Zu-Zustand (bool) unter ihrem Key ab.
+                  // Ohne eigenen Key läsen Textfelder darin (eigene Punkte der
+                  // Checklisten) dort ihre Scroll-Position (double) - Absturz.
+                  KeyedSubtree(
+                    key: PageStorageKey<String>(
+                      'leader-note-body-${section.heading}',
                     ),
-                    const SizedBox(height: 12),
-                  ],
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        for (final (index, block)
+                            in section.blocks.indexed) ...[
+                          _LeaderNoteBlockView(
+                            block: block,
+                            sectionHeading: section.heading,
+                            blockIndex: index,
+                          ),
+                          const SizedBox(height: 12),
+                        ],
+                      ],
+                    ),
+                  ),
                 ],
               ),
             ),
+          if (sessionId != null)
+            _PersonalNotesCard(sessionId: sessionId!, collapsible: true),
         ],
       );
     }
@@ -86,7 +110,103 @@ class LeaderNoteView extends StatelessWidget {
           ],
           const SizedBox(height: 12),
         ],
+        if (sessionId != null)
+          _PersonalNotesCard(sessionId: sessionId!, collapsible: false),
       ],
+    );
+  }
+}
+
+/// „Meine Notizen“: freier Text des Leiters zu dieser Einheit, lokal
+/// gespeichert (siehe [LeaderPersonalNotesCubit]).
+class _PersonalNotesCard extends StatefulWidget {
+  final String sessionId;
+  final bool collapsible;
+
+  const _PersonalNotesCard({
+    required this.sessionId,
+    required this.collapsible,
+  });
+
+  @override
+  State<_PersonalNotesCard> createState() => _PersonalNotesCardState();
+}
+
+class _PersonalNotesCardState extends State<_PersonalNotesCard> {
+  late final TextEditingController _controller = TextEditingController(
+    text: context.read<LeaderPersonalNotesCubit>().noteFor(widget.sessionId),
+  );
+
+  @override
+  void didUpdateWidget(covariant _PersonalNotesCard oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if (oldWidget.sessionId != widget.sessionId) {
+      _controller.text = context.read<LeaderPersonalNotesCubit>().noteFor(
+        widget.sessionId,
+      );
+    }
+  }
+
+  @override
+  void dispose() {
+    _controller.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final l10n = AppLocalizations.of(context);
+    final field = TextField(
+      controller: _controller,
+      minLines: 3,
+      maxLines: null,
+      keyboardType: TextInputType.multiline,
+      decoration: InputDecoration(
+        hintText: l10n.leaderPersonalNotesHint,
+        border: const OutlineInputBorder(),
+      ),
+      onChanged: (text) => context.read<LeaderPersonalNotesCubit>().setNote(
+        widget.sessionId,
+        text,
+      ),
+    );
+    final title = Text(
+      l10n.leaderPersonalNotesTitle,
+      style: theme.textTheme.titleMedium?.copyWith(
+        fontWeight: FontWeight.bold,
+        color: theme.colorScheme.primary,
+      ),
+    );
+    if (!widget.collapsible) {
+      return Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [title, const SizedBox(height: 12), field],
+      );
+    }
+    final hasNote = _controller.text.trim().isNotEmpty;
+    return Card(
+      clipBehavior: Clip.antiAlias,
+      child: ExpansionTile(
+        key: PageStorageKey<String>(
+          'leader-personal-notes-${widget.sessionId}',
+        ),
+        initiallyExpanded: hasNote,
+        leading: const Icon(Icons.edit_note),
+        shape: const Border(),
+        collapsedShape: const Border(),
+        title: title,
+        childrenPadding: const EdgeInsets.fromLTRB(16, 0, 16, 16),
+        // Eigener Key für das Textfeld, siehe Abschnitte oben.
+        children: [
+          KeyedSubtree(
+            key: PageStorageKey<String>(
+              'leader-personal-notes-body-${widget.sessionId}',
+            ),
+            child: field,
+          ),
+        ],
+      ),
     );
   }
 }
@@ -313,7 +433,10 @@ class _LeaderChecklistViewState extends State<_LeaderChecklistView> {
         return Column(
           children: [
             for (final item in widget.items)
-              tile(item, LeaderChecklistCubit.keyFor(widget.legacyHeading, item)),
+              tile(
+                item,
+                LeaderChecklistCubit.keyFor(widget.legacyHeading, item),
+              ),
             for (final item in state.custom[widget.listKey] ?? const <String>[])
               tile(
                 item,

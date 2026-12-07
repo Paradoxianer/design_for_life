@@ -1124,4 +1124,11 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get leaderChecklistRemoveItem => 'Remove item';
+
+  @override
+  String get leaderPersonalNotesTitle => 'My notes';
+
+  @override
+  String get leaderPersonalNotesHint =>
+      'Your own notes on this session (stored only on this device) …';
 }

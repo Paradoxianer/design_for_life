@@ -11,6 +11,7 @@ import 'package:design_for_life/features/group_photo/bloc/group_photo_bloc.dart'
 import 'package:design_for_life/features/imagine/bloc/imagine_bloc.dart';
 import 'package:design_for_life/features/leader_notes/bloc/leader_checklist_cubit.dart';
 import 'package:design_for_life/features/leader_notes/bloc/leader_mode_bloc.dart';
+import 'package:design_for_life/features/leader_notes/bloc/leader_personal_notes_cubit.dart';
 import 'package:design_for_life/features/life_tree/bloc/life_tree_bloc.dart';
 import 'package:design_for_life/features/listening_prayer/bloc/listening_prayer_bloc.dart';
 import 'package:design_for_life/features/notes/bloc/notes_bloc.dart';
@@ -58,6 +59,7 @@ void main() {
       'LeaderModeBloc': LeaderModeBloc(),
       'ChecklistBloc': ChecklistBloc(),
       'LeaderChecklistCubit': LeaderChecklistCubit(),
+      'LeaderPersonalNotesCubit': LeaderPersonalNotesCubit(),
       'LanguageCubit': LanguageCubit(),
       'PrivacyNoticeCubit': PrivacyNoticeCubit(),
     };

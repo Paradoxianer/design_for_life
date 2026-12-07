@@ -1,6 +1,7 @@
 {
   "session_1": {
     "sessionTitle": "Einheit Eins: Hallo, guten Abend und willkommen!",
+    "collapsible": true,
     "sections": [
       {
         "heading": "Einführung in den Kurs / grundlegende Infos",
@@ -207,6 +208,7 @@
   },
   "session_2": {
     "sessionTitle": "Einheit Zwei: Zurück in die Zukunft",
+    "collapsible": true,
     "sections": [
       {
         "heading": "Einführung",
@@ -400,7 +402,18 @@
           {
             "type": "paragraph",
             "text": "So wie jemand im Voraus alles vorbereitet, damit ein anderer sein Ziel erreicht, hat Gott dich und dein Leben bereits für dein Ziel vorbereitet."
-          },
+          }
+        ]
+      }
+    ]
+  },
+  "session_3": {
+    "sessionTitle": "Lebensbaum – erstelle deinen persönlichen Lebensbaum",
+    "collapsible": true,
+    "sections": [
+      {
+        "heading": "Einführung (am Ende von Einheit Zwei)",
+        "blocks": [
           {
             "type": "paragraph",
             "text": "Wir möchten jetzt zurückschauen auf das, was Gott bisher vorbereitet hat. Ich zeige euch an einem/meinem Lebensbaum, wie so etwas aussehen kann (siehe Anhang)."
@@ -422,12 +435,7 @@
             "text": "Eure Aufgabe wird es sein von der Geburt her zu schauen: Wer oder was hat mich beeinflusst, und wie hat mich das geprägt."
           }
         ]
-      }
-    ]
-  },
-  "session_3": {
-    "sessionTitle": "Lebensbaum – erstelle deinen persönlichen Lebensbaum",
-    "sections": [
+      },
       {
         "heading": "Gruppenarbeit – Lebensbaum zeichnen",
         "blocks": [
@@ -474,6 +482,7 @@
   },
   "session_4": {
     "sessionTitle": "Einheit Drei: Das Hier und Jetzt",
+    "collapsible": true,
     "sections": [
       {
         "heading": "„Ich? Auf gar keinen Fall!“",
@@ -533,37 +542,11 @@
         ]
       },
       {
-        "heading": "Gruppenarbeit (Abschluss Einheit Drei)",
+        "heading": "Gemeinsames Gebet",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Schreibt auf was wir vom Lebensbaum und aus den Fragebögen gelernt haben. Du kannst gern deine bisherigen Ergebnisse auf Seite 10 im Teilnehmerheft in der Tabelle vermerken.\nErmutige die Teilnehmer die Eindrücke in einem Bild aufzumalen oder in einer Collage zu verarbeiten."
-          },
-          {
-            "type": "paragraph",
-            "text": "Die Frage dabei:"
-          },
-          {
-            "type": "bulletList",
-            "items": [
-              "Bei welchen Tätigkeiten würden alle Dinge (Geschichte, Gaben, Werte) zusammenkommen."
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": "Die Teilnehmer können sich gegenseitig ihre entstandenen Bilder vorstellen, dabei sind folgende Fragen hilfreich:"
-          },
-          {
-            "type": "bulletList",
-            "items": [
-              "Welche Schlüsse kannst du aus deinen Fragebögen und dem Lebensbaum ziehen?",
-              "Was für ein „großes Bild“ (was für einen großen Entwurf) kannst du darin erkennen?",
-              "Gibt es etwas, das dich überrascht hat?"
-            ]
-          },
-          {
-            "type": "subheading",
-            "text": "Gemeinsames Gebet"
+            "text": "Die Einheit mit einem gemeinsamen Gebet abschließen."
           }
         ]
       }
@@ -571,6 +554,7 @@
   },
   "session_5": {
     "sessionTitle": "Gaben",
+    "collapsible": true,
     "sections": [
       {
         "heading": "Gaben",
@@ -622,6 +606,7 @@
   },
   "session_6": {
     "sessionTitle": "Werte",
+    "collapsible": true,
     "sections": [
       {
         "heading": "Werte",
@@ -657,6 +642,7 @@
   },
   "session_7": {
     "sessionTitle": "Einheit Vier: Bete, träume, höre!",
+    "collapsible": true,
     "sections": [
       {
         "heading": "Vorbereitung",
@@ -883,11 +869,58 @@
             "reference": "Hiob 33,14-18"
           }
         ]
+      },
+      {
+        "heading": "Nachbesprechung (Einheit Fünf)",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Die Bilder/Texte, die während der Gebetszeit am letzten Abend entstanden sind, werden erklärt und besprochen. Dabei ist es sinnvoll, besonders die Bezüge zur Bibel, zu den Gaben, Werten und Leidenschaften zu hinterfragen/herauszustreichen."
+          }
+        ]
+      }
+    ]
+  },
+  "session_synthesis": {
+    "sessionTitle": "Verknüpfungen – das große Bild",
+    "collapsible": true,
+    "sections": [
+      {
+        "heading": "Gruppenarbeit IV – Das große Bild",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Schreibt auf was wir vom Lebensbaum und aus den Fragebögen gelernt haben. Du kannst gern deine bisherigen Ergebnisse auf Seite 10 im Teilnehmerheft in der Tabelle vermerken.\nErmutige die Teilnehmer die Eindrücke in einem Bild aufzumalen oder in einer Collage zu verarbeiten."
+          },
+          {
+            "type": "paragraph",
+            "text": "Die Frage dabei:"
+          },
+          {
+            "type": "bulletList",
+            "items": [
+              "Bei welchen Tätigkeiten würden alle Dinge (Geschichte, Gaben, Werte) zusammenkommen."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Die Teilnehmer können sich gegenseitig ihre entstandenen Bilder vorstellen, dabei sind folgende Fragen hilfreich:"
+          },
+          {
+            "type": "bulletList",
+            "items": [
+              "Welche Schlüsse kannst du aus deinen Fragebögen und dem Lebensbaum ziehen?",
+              "Was für ein „großes Bild“ (was für einen großen Entwurf) kannst du darin erkennen?",
+              "Gibt es etwas, das dich überrascht hat?"
+            ]
+          }
+        ]
       }
     ]
   },
   "session_9": {
     "sessionTitle": "Einheit Fünf: Weißt du, wohin die Reise geht?",
+    "collapsible": true,
     "sections": [
       {
         "heading": "Deine Berufung – deine Reaktion",
@@ -1009,20 +1042,12 @@
             "text": "Gott erwartet eine Antwort auf seinen Ruf, und ihr müsst von ihm erfahren, was sein Wille ist."
           }
         ]
-      },
-      {
-        "heading": "Gruppenarbeit",
-        "blocks": [
-          {
-            "type": "paragraph",
-            "text": "Die Bilder/Texte, die während der Gebetszeit am letzten Abend entstanden sind, werden erklärt und besprochen. Dabei ist es sinnvoll, besonders die Bezüge zur Bibel, zu den Gaben, Werten und Leidenschaften zu hinterfragen/herauszustreichen."
-          }
-        ]
       }
     ]
   },
   "session_10": {
     "sessionTitle": "Einheit Sechs: Übermorgen",
+    "collapsible": true,
     "sections": [
       {
         "heading": "Vorbereitung",

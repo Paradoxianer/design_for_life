@@ -338,5 +338,7 @@
   "languageDraft": "Wersja robocza – tłumaczenie maszynowe",
   "leaderChecklistAddItem": "Dodaj własny punkt",
   "leaderChecklistNewItemHint": "Własny punkt …",
-  "leaderChecklistRemoveItem": "Usuń punkt"
+  "leaderChecklistRemoveItem": "Usuń punkt",
+  "leaderPersonalNotesTitle": "Moje notatki",
+  "leaderPersonalNotesHint": "Własne notatki do tej jednostki (zapisane tylko na tym urządzeniu) …"
 }

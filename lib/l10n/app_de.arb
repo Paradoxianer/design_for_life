@@ -466,5 +466,7 @@
   "languageDraft": "Entwurf – maschinell übersetzt",
   "leaderChecklistAddItem": "Eigenen Punkt hinzufügen",
   "leaderChecklistNewItemHint": "Eigener Punkt …",
-  "leaderChecklistRemoveItem": "Punkt entfernen"
+  "leaderChecklistRemoveItem": "Punkt entfernen",
+  "leaderPersonalNotesTitle": "Meine Notizen",
+  "leaderPersonalNotesHint": "Eigene Notizen zu dieser Einheit (nur auf diesem Gerät gespeichert) …"
 }

@@ -172,6 +172,7 @@ class _SynthesisScreenState extends State<SynthesisScreen> {
         return DflModuleScaffold(
           title: widget.title,
           initialEditMode: widget.initialEditMode,
+          leaderNoteSessionId: 'session_synthesis',
           shareableContent: shareContent.items.isNotEmpty ? shareContent : null,
           onShare: (selectedItems) => ShareService.shareContent(
             context: context,

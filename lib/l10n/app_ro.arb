@@ -338,5 +338,7 @@
   "languageDraft": "Ciornă – tradus automat",
   "leaderChecklistAddItem": "Adaugă un punct propriu",
   "leaderChecklistNewItemHint": "Punctul tău …",
-  "leaderChecklistRemoveItem": "Elimină punctul"
+  "leaderChecklistRemoveItem": "Elimină punctul",
+  "leaderPersonalNotesTitle": "Notițele mele",
+  "leaderPersonalNotesHint": "Notițe proprii despre această sesiune (salvate doar pe acest dispozitiv) …"
 }

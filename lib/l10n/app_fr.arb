@@ -338,5 +338,7 @@
   "languageDraft": "Brouillon – traduit automatiquement",
   "leaderChecklistAddItem": "Ajouter un point personnel",
   "leaderChecklistNewItemHint": "Votre point …",
-  "leaderChecklistRemoveItem": "Supprimer le point"
+  "leaderChecklistRemoveItem": "Supprimer le point",
+  "leaderPersonalNotesTitle": "Mes notes",
+  "leaderPersonalNotesHint": "Vos notes sur cette séance (enregistrées uniquement sur cet appareil) …"
 }

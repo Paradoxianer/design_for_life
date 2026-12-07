@@ -1133,4 +1133,11 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get leaderChecklistRemoveItem => 'Punkt entfernen';
+
+  @override
+  String get leaderPersonalNotesTitle => 'Meine Notizen';
+
+  @override
+  String get leaderPersonalNotesHint =>
+      'Eigene Notizen zu dieser Einheit (nur auf diesem Gerät gespeichert) …';
 }

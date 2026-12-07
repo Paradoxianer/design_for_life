@@ -2,6 +2,7 @@
   "_note": "Draft English translation of leader_notes_de.json (#83), produced by Claude. Bible quotes here are original English renderings of the same passages the German paraphrases, not copied from any specific published English translation - deliberately, since the German source itself appears to quote a licensed modern paraphrase (not a public-domain wording), and this file is a first pass pending native-speaker/ministry review (see #33). Swap these quotes for the ministry's own preferred licensed English Bible translation before real-world release. This key is metadata only and is ignored by LeaderNotesRepository, which only reads session ids.",
   "session_1": {
     "sessionTitle": "Session One: Hello, Good Evening and Welcome!",
+    "collapsible": true,
     "sections": [
       {
         "heading": "Introduction to the Course / Basic Information",
@@ -208,6 +209,7 @@
   },
   "session_2": {
     "sessionTitle": "Session Two: Back to the Future",
+    "collapsible": true,
     "sections": [
       {
         "heading": "Introduction",
@@ -401,7 +403,18 @@
           {
             "type": "paragraph",
             "text": "Just as someone gets everything ready in advance so that another person can reach their goal, God has already prepared you and your life for the goal He has for you."
-          },
+          }
+        ]
+      }
+    ]
+  },
+  "session_3": {
+    "sessionTitle": "Life Tree – create your personal life tree",
+    "collapsible": true,
+    "sections": [
+      {
+        "heading": "Introduction (at the end of Session Two)",
+        "blocks": [
           {
             "type": "paragraph",
             "text": "Now let's look back at what God has already prepared. I'll show you, on a life tree of my own, what that can look like (see appendix)."
@@ -423,12 +436,7 @@
             "text": "Your task will be to look all the way back to your birth and ask: who or what has influenced me, and how has that shaped me?"
           }
         ]
-      }
-    ]
-  },
-  "session_3": {
-    "sessionTitle": "Life Tree – create your personal life tree",
-    "sections": [
+      },
       {
         "heading": "Group Work – Drawing the Life Tree",
         "blocks": [
@@ -475,6 +483,7 @@
   },
   "session_4": {
     "sessionTitle": "Session Three: The Here and Now",
+    "collapsible": true,
     "sections": [
       {
         "heading": "\"Me? No Way!\"",
@@ -534,37 +543,11 @@
         ]
       },
       {
-        "heading": "Group Work (Closing Session Three)",
+        "heading": "Shared Prayer",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Write down what you've learned from the Life Tree and from the questionnaires. Feel free to note your findings so far on page 10 of your participant booklet, in the table.\nEncourage participants to turn their impressions into a drawing or a collage."
-          },
-          {
-            "type": "paragraph",
-            "text": "The guiding question:"
-          },
-          {
-            "type": "bulletList",
-            "items": [
-              "In which activities would everything (your story, your gifts, your values) come together?"
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": "Participants can present their pictures to each other; these questions may help:"
-          },
-          {
-            "type": "bulletList",
-            "items": [
-              "What conclusions can you draw from your questionnaires and your Life Tree?",
-              "What \"big picture\" (what larger design) can you make out in it?",
-              "Is there anything that surprised you?"
-            ]
-          },
-          {
-            "type": "subheading",
-            "text": "Shared Prayer"
+            "text": "Close the session with a time of prayer together."
           }
         ]
       }
@@ -572,6 +555,7 @@
   },
   "session_5": {
     "sessionTitle": "Spiritual Gifts",
+    "collapsible": true,
     "sections": [
       {
         "heading": "Gifts",
@@ -623,6 +607,7 @@
   },
   "session_6": {
     "sessionTitle": "Values",
+    "collapsible": true,
     "sections": [
       {
         "heading": "Values",
@@ -658,6 +643,7 @@
   },
   "session_7": {
     "sessionTitle": "Session Four: Pray, Dream, Listen!",
+    "collapsible": true,
     "sections": [
       {
         "heading": "Preparation",
@@ -884,11 +870,58 @@
             "reference": "Job 33:14-18"
           }
         ]
+      },
+      {
+        "heading": "Debrief (Session Five)",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The images and texts that came up during last night's prayer time are explained and discussed in the group. It's especially helpful to look for connections to the Bible, and to your gifts, values, and passions - and to question or highlight them."
+          }
+        ]
+      }
+    ]
+  },
+  "session_synthesis": {
+    "sessionTitle": "Connections – the big picture",
+    "collapsible": true,
+    "sections": [
+      {
+        "heading": "Group Work IV – The Big Picture",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Write down what you've learned from the Life Tree and from the questionnaires. Feel free to note your findings so far on page 10 of your participant booklet, in the table.\nEncourage participants to turn their impressions into a drawing or a collage."
+          },
+          {
+            "type": "paragraph",
+            "text": "The guiding question:"
+          },
+          {
+            "type": "bulletList",
+            "items": [
+              "In which activities would everything (your story, your gifts, your values) come together?"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Participants can present their pictures to each other; these questions may help:"
+          },
+          {
+            "type": "bulletList",
+            "items": [
+              "What conclusions can you draw from your questionnaires and your Life Tree?",
+              "What \"big picture\" (what larger design) can you make out in it?",
+              "Is there anything that surprised you?"
+            ]
+          }
+        ]
       }
     ]
   },
   "session_9": {
     "sessionTitle": "Session Five: Do you know the way to San Jose",
+    "collapsible": true,
     "sections": [
       {
         "heading": "Your Calling - Your Response",
@@ -1010,20 +1043,12 @@
             "text": "God expects a response to His call, and you need to find out from Him what His will actually is."
           }
         ]
-      },
-      {
-        "heading": "Group Work",
-        "blocks": [
-          {
-            "type": "paragraph",
-            "text": "The images and texts that came up during last night's prayer time are explained and discussed in the group. It's especially helpful to look for connections to the Bible, and to your gifts, values, and passions - and to question or highlight them."
-          }
-        ]
       }
     ]
   },
   "session_10": {
     "sessionTitle": "Session Six: The Day After Tomorrow",
+    "collapsible": true,
     "sections": [
       {
         "heading": "Preparation",

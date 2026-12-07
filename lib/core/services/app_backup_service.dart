@@ -45,6 +45,8 @@ class AppBackupService {
     'ChecklistBloc',
     // Haken und eigene Punkte der Leiter-Checklisten (#103).
     'LeaderChecklistCubit',
+    // Eigene Notizen der Leiter je Einheit.
+    'LeaderPersonalNotesCubit',
   ];
 
   static String exportJson() {
