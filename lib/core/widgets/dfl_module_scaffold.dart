@@ -57,26 +57,47 @@ class DflModuleScaffoldState extends State<DflModuleScaffold> {
   LeaderNoteSession? _leaderNoteSession;
   bool _showLeaderInfo = false;
 
+  /// Für welche Einheit und Sprache [_leaderNoteSession] geladen wurde.
+  String? _loadedLeaderKey;
+
   @override
   void initState() {
     super.initState();
     _isEditMode = widget.initialEditMode;
+  }
 
-    if (widget.leaderNoteSessionId != null) {
-      // Locale isn't available yet this early (needs an inherited
-      // Localizations lookup) - same postFrameCallback pattern used
-      // elsewhere in this app (e.g. SpiritualGiftsEditor) to defer content
-      // loading that depends on it until just after the first frame.
-      WidgetsBinding.instance.addPostFrameCallback((_) async {
-        if (!mounted) return;
-        final locale = Localizations.localeOf(context).languageCode;
-        final sessions = await LeaderNotesRepository().loadSessions(locale);
-        if (!mounted) return;
-        setState(() {
-          _leaderNoteSession = sessions[widget.leaderNoteSessionId];
-        });
-      });
+  // Die Leiter-Infos werden neu geladen, sobald sich Einheit oder Sprache
+  // ändern. Flutter verwendet den State weiter, wenn man zwischen zwei
+  // Einheiten desselben Moduls wechselt (z. B. zwei Notiz-Einheiten) - ein
+  // Laden nur in initState zeigte dann weiter die Infos der vorigen Einheit.
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    _loadLeaderNote();
+  }
+
+  @override
+  void didUpdateWidget(covariant DflModuleScaffold oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if (oldWidget.leaderNoteSessionId != widget.leaderNoteSessionId) {
+      _loadLeaderNote();
     }
+  }
+
+  Future<void> _loadLeaderNote() async {
+    final id = widget.leaderNoteSessionId;
+    final locale = Localizations.localeOf(context).languageCode;
+    final key = '$id|$locale';
+    if (key == _loadedLeaderKey) return;
+    _loadedLeaderKey = key;
+    // Läuft vor dem nächsten build (didChangeDependencies/didUpdateWidget),
+    // daher ohne setState zurücksetzen.
+    _leaderNoteSession = null;
+    if (id == null) return;
+    final sessions = await LeaderNotesRepository().loadSessions(locale);
+    // Inzwischen auf eine andere Einheit/Sprache gewechselt: verwerfen.
+    if (!mounted || _loadedLeaderKey != key) return;
+    setState(() => _leaderNoteSession = sessions[id]);
   }
 
   /// Wechselt zwischen dem Modul und den Leiter-Infos (#83). Die Leiter-Info
