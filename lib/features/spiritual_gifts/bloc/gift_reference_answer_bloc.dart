@@ -12,6 +12,11 @@ part 'gift_reference_answer_state.dart';
 /// mid-flow.
 class GiftReferenceAnswerBloc
     extends HydratedBloc<GiftReferenceAnswerEvent, GiftReferenceAnswerState> {
+  /// Fester Speicherschlüssel: Der Standard (runtimeType) wird im
+  /// Web-Release minifiziert und ändert sich mit jedem Build.
+  @override
+  String get storagePrefix => 'GiftReferenceAnswerBloc';
+
   GiftReferenceAnswerBloc() : super(const GiftReferenceAnswerState()) {
     on<AnswerReferenceQuestion>(_onAnswerReferenceQuestion);
     on<ClearReferenceAssessment>(_onClearReferenceAssessment);

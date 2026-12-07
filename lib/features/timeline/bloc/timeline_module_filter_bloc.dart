@@ -15,6 +15,11 @@ part 'timeline_module_filter_state.dart';
 /// restarts.
 class TimelineModuleFilterBloc
     extends HydratedBloc<TimelineModuleFilterEvent, TimelineModuleFilterState> {
+  /// Fester Speicherschlüssel: Der Standard (runtimeType) wird im
+  /// Web-Release minifiziert und ändert sich mit jedem Build.
+  @override
+  String get storagePrefix => 'TimelineModuleFilterBloc';
+
   TimelineModuleFilterBloc() : super(const TimelineModuleFilterState()) {
     on<SetAllowedModules>(_onSetAllowedModules);
   }

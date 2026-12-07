@@ -4,6 +4,11 @@ import 'values_state.dart';
 import '../models/value_item.dart';
 
 class ValuesBloc extends HydratedBloc<ValuesEvent, ValuesState> {
+  /// Fester Speicherschlüssel: Der Standard (runtimeType) wird im
+  /// Web-Release minifiziert und ändert sich mit jedem Build.
+  @override
+  String get storagePrefix => 'ValuesBloc';
+
   ValuesBloc() : super(const ValuesState()) {
     on<ValuesStarted>((event, emit) {
       if (state.allValues.isEmpty) {

@@ -5,6 +5,11 @@ part 'synthesis_event.dart';
 part 'synthesis_state.dart';
 
 class SynthesisBloc extends HydratedBloc<SynthesisEvent, SynthesisState> {
+  /// Fester Speicherschlüssel: Der Standard (runtimeType) wird im
+  /// Web-Release minifiziert und ändert sich mit jedem Build.
+  @override
+  String get storagePrefix => 'SynthesisBloc';
+
   SynthesisBloc() : super(const SynthesisState()) {
     on<InitializeSynthesis>(_onInitializeSynthesis);
     on<MoveSynthesisCard>(_onMoveSynthesisCard);
